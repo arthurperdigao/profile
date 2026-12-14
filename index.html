@@ -3,820 +3,748 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Arthur Perdigão | SDET & QA Architect</title>
-    <meta name="description" content="Arthur Perdigão - SDET & QA Architect | Automação E2E com Playwright & TypeScript, Validação de APIs, Esteiras CI/CD e Inovação com IA (LLM, RAG & Scraping).">
+    <title>Arthur Perdigão | Senior SDET &amp; QA Architect</title>
+    <meta name="description" content="Arthur Perdigão — Senior SDET & QA Architect especialista em automação E2E com Playwright & TypeScript, validação de APIs críticas e IA Generativa (LLM, RAG & Scraping).">
+    <meta name="author" content="Arthur Perdigão">
+    <meta name="theme-color" content="#060911">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+    <!-- Open Graph / Social Preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Arthur Perdigão | Senior SDET & QA Architect">
+    <meta property="og:description" content="Automação E2E com Playwright & TypeScript, arquitetura de qualidade em Fintechs e Travel Techs, e IA Generativa (RAG) com redução de 89% em escalonamentos de suporte.">
+    <meta property="og:image" content="assets/og-preview.png">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:locale:alternate" content="en_US">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Arthur Perdigão | Senior SDET & QA Architect">
+    <meta name="twitter:description" content="Engenharia de Qualidade E2E, Playwright & TypeScript e sistemas de IA Generativa (LLM & RAG).">
+    <meta name="twitter:image" content="assets/og-preview.png">
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Arthur Perdigão",
+      "jobTitle": "Senior SDET & QA Architect",
+      "worksFor": { "@type": "Organization", "name": "Paytrack" },
+      "address": { "@type": "PostalAddress", "addressLocality": "Belo Horizonte", "addressRegion": "MG", "addressCountry": "BR" },
+      "email": "mailto:arthuradm2016@gmail.com",
+      "sameAs": [
+        "https://www.linkedin.com/in/arthur-perdig%C3%A3o-596b98185/",
+        "https://github.com/arthurperdigao"
+      ]
+    }
+    </script>
 </head>
 <body>
-    <canvas id="bg-canvas"></canvas>
-    <div class="cursor-dot"></div>
-    <div class="cursor-outline"></div>
-    
+    <a href="#main-content" class="skip-link" data-i18n="skip_to_content">Pular para o conteúdo principal</a>
+
+    <!-- Clean Futuristic Ambient Lighting (Zero Visual Noise) -->
+    <div class="ambient-bg" aria-hidden="true">
+        <div class="top-spotlight"></div>
+        <div class="hero-dot-field"></div>
+    </div>
+
     <div id="app">
         <!-- HEADER / NAVIGATION -->
-        <header>
-            <nav>
-                <div class="logo">
-                    AP<span>.</span> <img src="iconeBrasil.jpg" alt="Brasil" class="flag-img">
-                </div>
-                
-                <ul class="nav-links">
-                    <li><a href="#home" data-i18n="nav_home">Início</a></li>
-                    <li><a href="#experience" data-i18n="nav_experience">Experiência</a></li>
-                    <li><a href="#projects" data-i18n="nav_projects">Cases & QA</a></li>
-                    <li><a href="#stack" data-i18n="nav_stack">Stack & Skills</a></li>
-                    <li><a href="#contact" data-i18n="nav_contact">Contato</a></li>
+        <header class="site-header">
+            <nav class="nav-shell" aria-label="Navegação principal">
+                <a href="#home" class="logo" aria-label="Arthur Perdigão - Início">
+                    <span class="logo-mark">AP<span class="logo-dot">.</span></span>
+                    <span class="logo-tag">SDET</span>
+                </a>
+
+                <ul class="nav-links" id="desktop-nav">
+                    <li><a href="#experience" class="nav-link" data-i18n="nav_experience">Experiência</a></li>
+                    <li><a href="#projects" class="nav-link" data-i18n="nav_projects">Cases &amp; IA</a></li>
+                    <li><a href="#stack" class="nav-link" data-i18n="nav_stack">Stack</a></li>
+                    <li><a href="#contact" class="nav-link" data-i18n="nav_contact">Contato</a></li>
                 </ul>
 
                 <div class="nav-actions">
-                    <a href="Arthur_Perdigao_CV.pdf" download="Arthur_Perdigao_CV.pdf" class="nav-cv-btn" target="_blank" title="Baixar Currículo em PDF">
-                        <i class="fa-solid fa-file-arrow-down"></i> <span data-i18n="nav_cv">Currículo PDF</span>
-                    </a>
-                    
-                    <div class="lang-selector">
-                        <button id="lang-btn" class="pill-btn">
-                            <span id="current-flag">🇧🇷</span>
-                            <span id="current-lang">PT</span>
-                        </button>
-                        <div class="lang-dropdown">
-                            <div class="lang-option" data-lang="pt">
-                                <span>🇧🇷</span> Português
-                            </div>
-                            <div class="lang-option" data-lang="en">
-                                <span>🇺🇸</span> English
-                            </div>
-                        </div>
+                    <div class="lang-switch" role="group" aria-label="Selecionar idioma">
+                        <button type="button" class="lang-btn active" data-lang="pt" aria-pressed="true">PT</button>
+                        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
                     </div>
 
-                    <button id="xray-toggle" title="X-Ray Mode">
-                        <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg>
+                    <a id="nav-cv-link" href="assets/cv/Arthur_Perdigao_CV_PT.pdf" download="Arthur_Perdigao_CV_PT.pdf" class="nav-cv-btn" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+                        <span data-i18n="nav_cv">Currículo PDF</span>
+                    </a>
+
+                    <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-drawer">
+                        <span></span>
+                        <span></span>
+                        <span></span>
                     </button>
                 </div>
             </nav>
+
+            <!-- Mobile Navigation Drawer -->
+            <div class="mobile-drawer" id="mobile-drawer" hidden>
+                <ul class="mobile-nav-list">
+                    <li><a href="#home" class="mobile-nav-link" data-i18n="nav_home">Início</a></li>
+                    <li><a href="#experience" class="mobile-nav-link" data-i18n="nav_experience">Experiência</a></li>
+                    <li><a href="#projects" class="mobile-nav-link" data-i18n="nav_projects">Cases &amp; IA</a></li>
+                    <li><a href="#stack" class="mobile-nav-link" data-i18n="nav_stack">Stack</a></li>
+                    <li><a href="#contact" class="mobile-nav-link" data-i18n="nav_contact">Contato</a></li>
+                </ul>
+                <div class="mobile-drawer-footer">
+                    <a id="mobile-cv-link" href="assets/cv/Arthur_Perdigao_CV_PT.pdf" download="Arthur_Perdigao_CV_PT.pdf" class="primary-btn full-width" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+                        <span data-i18n="cta_download_cv">Baixar Currículo (PDF)</span>
+                    </a>
+                </div>
+            </div>
         </header>
 
-        <main>
+        <main id="main-content">
             <!-- HERO SECTION -->
             <section id="home" class="hero">
-                <div class="container hero-grid">
-                    <div class="hero-content">
-                        <div class="hero-badge">
-                            <span class="pulse-dot"></span>
-                            <span data-i18n="hero_badge">Disponível para Oportunidades • SDET & QA Architect</span>
+                <div class="container">
+                    <div class="hero-grid">
+                        <div class="hero-content">
+                            <div class="hero-eyebrow">
+                                <span class="signal-dot" aria-hidden="true"></span>
+                                <span data-i18n="hero_eyebrow">SENIOR SDET &amp; QA ARCHITECT</span>
+                            </div>
+
+                            <h1 class="hero-name">Arthur Perdigão</h1>
+
+                            <p class="hero-headline" data-i18n="hero_headline">
+                                Automação E2E, Qualidade em Escala &amp; IA Generativa (RAG).
+                            </p>
+
+                            <p class="hero-bio" data-i18n="hero_bio">
+                                Especialista em Playwright, TypeScript, validação de APIs críticas e agentes LLM/RAG em fintechs e travel techs.
+                            </p>
+
+                            <div class="hero-cta">
+                                <a href="#projects" class="primary-btn">
+                                    <i class="fa-solid fa-diagram-project" aria-hidden="true"></i>
+                                    <span data-i18n="cta_cases">Ver Cases &amp; Arquitetura</span>
+                                </a>
+                                <a href="#experience" class="secondary-btn">
+                                    <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+                                    <span data-i18n="cta_experience">Experiência</span>
+                                </a>
+                            </div>
                         </div>
 
-                        <h1 class="glitch-text scramble" data-text="Arthur Perdigão">Arthur Perdigão</h1>
-                        
-                        <div class="hero-role-title" data-i18n="hero_role">
-                            SDET & QA Architect | Automação E2E | Inovação com IA (LLM, RAG & Scraping)
-                        </div>
-                        
-                        <p class="hero-subtitle" data-i18n="hero_subtitle">
-                            Engenharia de Qualidade de Software de alto nível unindo automação resiliente com Playwright & TypeScript, validação de APIs críticas e integração de Inteligência Artificial generativa.
-                        </p>
-                        
-                        <p class="hero-bio" data-i18n="hero_bio">
-                            Atuando desde 2018 com foco em automação de testes e qualidade de ponta a ponta. Experiência sólida em fintechs (crédito consignado) e travel techs, liderança técnica, ambientes Staging/UAT e arquitetura RAG para aceleração de suporte e esteiras de engenharia.
-                        </p>
-                        
-                        <div class="hero-cta">
-                            <a href="#experience" class="primary-btn">
-                                <i class="fa-solid fa-briefcase"></i> <span data-i18n="cta_experience">Trajetória Corporativa</span>
-                            </a>
-                            <a href="Arthur_Perdigao_CV.pdf" download="Arthur_Perdigao_CV.pdf" class="secondary-btn" target="_blank">
-                                <i class="fa-solid fa-file-pdf"></i> <span data-i18n="cta_download_cv">Baixar Currículo (PDF)</span>
-                            </a>
-                            <a href="#contact" class="secondary-btn">
-                                <i class="fa-solid fa-envelope"></i> <span data-i18n="cta_contact">Falar Comigo</span>
-                            </a>
-                        </div>
+                        <div class="hero-visual">
+                            <div class="holo-frame">
+                                <div class="corner tl" aria-hidden="true"></div>
+                                <div class="corner tr" aria-hidden="true"></div>
+                                <div class="corner bl" aria-hidden="true"></div>
+                                <div class="corner br" aria-hidden="true"></div>
+                                <div class="holo-glow" aria-hidden="true"></div>
 
-                        <div class="quick-stats">
-                            <div class="stat-item">
-                                <span class="stat-value" data-i18n="stat_years">8+ ANOS</span>
-                                <span class="stat-label" data-i18n="stat_years_label">Experiência em QA</span>
-                            </div>
-                            <div class="stat-item">
-                                <span class="stat-value" data-i18n="stat_e2e">100+ E2E</span>
-                                <span class="stat-label" data-i18n="stat_e2e_label">Cenários Playwright</span>
-                            </div>
-                            <div class="stat-item">
-                                <span class="stat-value" data-i18n="stat_ai">LLM & RAG</span>
-                                <span class="stat-label" data-i18n="stat_ai_label">Inovação & Scraping</span>
-                            </div>
-                            <div class="stat-item">
-                                <span class="stat-value" data-i18n="stat_domains">FINTECH & TRAVEL</span>
-                                <span class="stat-label" data-i18n="stat_domains_label">Verticais Críticas</span>
+                                <div class="portrait-wrap">
+                                    <img src="assets/arthur-perdigao.png" alt="Arthur Perdigão — Senior SDET & QA Architect" class="profile-photo" width="400" height="400" decoding="async">
+                                </div>
+
+                                <div class="holo-caption">
+                                    <span class="holo-role" data-i18n="holo_role">Senior SDET &amp; QA Architect</span>
+                                    <span class="holo-loc">Belo Horizonte, BR</span>
+                                </div>
                             </div>
                         </div>
                     </div>
 
-                    <div class="hero-visual">
-                        <div class="portrait-frame">
-                            <div class="portrait-glow"></div>
-                            <img src="1774290668490-removebg-preview.png" alt="Arthur Perdigão" class="profile-photo">
-                            <div class="portrait-badge">
-                                <span class="portrait-badge-role">Arthur Perdigão</span>
-                                <span class="portrait-badge-status"><span class="pulse-dot"></span> Senior SDET</span>
-                            </div>
+                    <!-- Full-Width High-Contrast Impact Bar -->
+                    <div class="impact-bar">
+                        <div class="impact-stat highlight">
+                            <span class="impact-num" data-i18n="kpi_rag_val">-89%</span>
+                            <span class="impact-title" data-i18n="kpi_rag_title">Chamados para Dev</span>
+                            <span class="impact-sub" data-i18n="kpi_rag_lbl">De 18 para 2/mês via IA RAG</span>
+                        </div>
+                        <div class="impact-stat">
+                            <span class="impact-num" data-i18n="kpi_e2e_val">100+</span>
+                            <span class="impact-title" data-i18n="kpi_e2e_title">Cenários E2E</span>
+                            <span class="impact-sub" data-i18n="kpi_e2e_lbl">Playwright &amp; Vitest</span>
+                        </div>
+                        <div class="impact-stat">
+                            <span class="impact-num" data-i18n="kpi_years_val">8+ Anos</span>
+                            <span class="impact-title" data-i18n="kpi_years_title">Em Tecnologia</span>
+                            <span class="impact-sub" data-i18n="kpi_years_lbl">5+ anos dedicados a QA</span>
+                        </div>
+                        <div class="impact-stat">
+                            <span class="impact-num" data-i18n="kpi_scale_val">43k+</span>
+                            <span class="impact-title" data-i18n="kpi_scale_title">Acessos Simultâneos</span>
+                            <span class="impact-sub" data-i18n="kpi_scale_lbl">Web &amp; Mobile em escala</span>
                         </div>
                     </div>
                 </div>
             </section>
 
-            <!-- EXPERIENCE SECTION (TRAJETÓRIA CORPORATIVA) -->
+            <!-- EXPERIENCE SECTION -->
             <section id="experience" class="section reveal">
                 <div class="container">
                     <div class="section-header">
-                        <span class="section-eyebrow">// TRAJETÓRIA CORPORATIVA</span>
-                        <h2 class="section-title" data-i18n="exp_title">Trajetória & Experiência</h2>
-                        <p class="section-subtitle" data-i18n="exp_subtitle">Histórico comprovado em engenharia de qualidade, automação e inovação tecnológica em produtos de grande escala.</p>
+                        <span class="section-eyebrow" data-i18n="exp_eyebrow">// TRAJETÓRIA</span>
+                        <h2 class="section-title" data-i18n="exp_title">Experiência Profissional</h2>
                     </div>
 
-                    <div class="exp-stream">
+                    <div class="timeline-stream">
                         <!-- 1. PAYTRACK -->
-                        <div class="exp-card glass">
-                            <div class="exp-card-header">
-                                <div class="exp-company-group">
-                                    <h3 class="exp-company-name">Paytrack</h3>
-                                    <span class="exp-badge current">ATUAL • SENIOR SDET</span>
+                        <article class="timeline-item">
+                            <div class="timeline-node current" aria-hidden="true"></div>
+                            <div class="exp-card">
+                                <div class="exp-head">
+                                    <div class="exp-title-wrap">
+                                        <h3 class="exp-company">Paytrack</h3>
+                                        <span class="exp-role" data-i18n="exp_paytrack_role">Engenheiro de Qualidade Sênior</span>
+                                    </div>
+                                    <span class="exp-date" data-i18n="exp_paytrack_date">Out 2025 — Atual</span>
                                 </div>
-                                <div class="exp-meta">
-                                    <i class="fa-regular fa-calendar"></i>
-                                    <span data-i18n="exp_paytrack_date">Outubro de 2025 — Presente (1 ano 1 mês)</span> • 
-                                    <span data-i18n="exp_paytrack_loc">Belo Horizonte, MG (Remoto/Híbrido)</span>
-                                </div>
-                            </div>
-                            
-                            <div class="exp-role-title" data-i18n="exp_paytrack_role">Engenheiro de Qualidade Senior</div>
 
-                            <div class="exp-pillars">
-                                <div class="exp-pillar">
-                                    <i class="fa-solid fa-compass exp-pillar-icon"></i>
-                                    <div data-i18n="exp_paytrack_b1" data-i18n-html="true"><strong>Estratégia de QA em Travel:</strong> Atuação estratégica na garantia de qualidade das verticais de Aéreo, Hotéis, Rodoviário e Carros, unindo engenharia de testes com soluções de Inteligência Artificial para otimização de processos internos.</div>
+                                <div class="exp-highlight">
+                                    <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+                                    <span data-i18n="exp_paytrack_highlight" data-i18n-html="true"><strong>IA Generativa &amp; RAG (-89%):</strong> Chat LLM com scraping contínuo (Jira &amp; Confluence) reduziu chamados abertos p/ dev de <strong>18 para 2/mês</strong> em todas as equipes.</span>
                                 </div>
-                                <div class="exp-pillar">
-                                    <i class="fa-solid fa-certificate exp-pillar-icon"></i>
-                                    <div data-i18n="exp_paytrack_b2" data-i18n-html="true"><strong>Aprovação e Homologação Técnica:</strong> Liderança na aprovação técnica e homologação de novos integradores, estabelecendo critérios rigorosos de prontidão em funcionalidade e qualidade antes do lançamento em produção.</div>
-                                </div>
-                                <div class="exp-pillar">
-                                    <i class="fa-solid fa-vial-circle-check exp-pillar-icon"></i>
-                                    <div data-i18n="exp_paytrack_b3" data-i18n-html="true"><strong>+100 Cenários E2E Automatizados:</strong> Desenvolvimento de mais de 100 cenários de testes automatizados com Playwright e Vitest, garantindo a resiliência de fluxos críticos de negócio (pesquisa, reserva, emissão e cancelamento).</div>
-                                </div>
-                                <div class="exp-pillar">
-                                    <i class="fa-solid fa-layer-group exp-pillar-icon"></i>
-                                    <div data-i18n="exp_paytrack_b4" data-i18n-html="true"><strong>Qualidade Multicamadas:</strong> Estruturação de estratégia multicamadas combinando testes manuais, análise estruturada de riscos, validação de APIs e escrita de cenários BDD em ambientes Local, Staging e UAT.</div>
-                                </div>
-                            </div>
 
-                            <div class="exp-callout">
-                                <i class="fa-solid fa-brain"></i>
-                                <div data-i18n="exp_paytrack_highlight" data-i18n-html="true">
-                                    <strong>Inovação com IA Generativa & RAG:</strong> Criei um sistema de chat LLM para equipes de suporte N1 e N2 com arquitetura RAG cruzando dados manuais com API proprietária de web scraping no Jira e Confluence. Automatizei a extração contínua de bugs resolvidos para retroalimentar a base de conhecimento da IA, gerando precisão e alta economia financeira para a empresa.
+                                <ul class="exp-list">
+                                    <li data-i18n="exp_paytrack_b1" data-i18n-html="true"><strong>100+ cenários E2E</strong> em Playwright e Vitest (Aéreo, Hotéis, Rodoviário e Carros).</li>
+                                    <li data-i18n="exp_paytrack_b2" data-i18n-html="true"><strong>Homologação técnica</strong> e critérios de prontidão para novos integradores em produção.</li>
+                                    <li data-i18n="exp_paytrack_b3" data-i18n-html="true"><strong>Qualidade multicamadas:</strong> risco, APIs REST e BDD em Local, Staging e UAT.</li>
+                                </ul>
+
+                                <div class="exp-tags">
+                                    <span>Playwright</span>
+                                    <span>Vitest</span>
+                                    <span>TypeScript</span>
+                                    <span>LLM &amp; RAG</span>
+                                    <span>Web Scraping</span>
                                 </div>
                             </div>
-
-                            <div class="exp-tags">
-                                <span>Playwright</span>
-                                <span>Vitest</span>
-                                <span>TypeScript</span>
-                                <span>LLM & RAG</span>
-                                <span>Web Scraping</span>
-                                <span>Jira & Confluence API</span>
-                                <span>BDD Gherkin</span>
-                                <span>Travel Verticals</span>
-                            </div>
-                        </div>
+                        </article>
 
                         <!-- 2. BANCO INTER -->
-                        <div class="exp-card glass">
-                            <div class="exp-card-header">
-                                <div class="exp-company-group">
-                                    <h3 class="exp-company-name">Inter</h3>
-                                    <span class="exp-badge fintech">FINTECH • BANCO INTER</span>
+                        <article class="timeline-item">
+                            <div class="timeline-node fintech" aria-hidden="true"></div>
+                            <div class="exp-card">
+                                <div class="exp-head">
+                                    <div class="exp-title-wrap">
+                                        <h3 class="exp-company">Banco Inter</h3>
+                                        <span class="exp-role" data-i18n="exp_inter_role">Analista de QA</span>
+                                    </div>
+                                    <span class="exp-date" data-i18n="exp_inter_date">Dez 2023 — Out 2025</span>
                                 </div>
-                                <div class="exp-meta">
-                                    <i class="fa-regular fa-calendar"></i>
-                                    <span data-i18n="exp_inter_date">Dezembro de 2023 — Outubro de 2025 (1 ano 11 meses)</span> • 
-                                    <span data-i18n="exp_inter_loc">Belo Horizonte, MG</span>
-                                </div>
-                            </div>
-                            
-                            <div class="exp-role-title" data-i18n="exp_inter_role">Analista de QA</div>
 
-                            <div class="exp-pillars">
-                                <div class="exp-pillar">
-                                    <i class="fa-solid fa-bolt-lightning exp-pillar-icon"></i>
-                                    <div data-i18n="exp_inter_b1" data-i18n-html="true"><strong>Automação Otimizada Playwright:</strong> Desenvolvimento de automações robustas utilizando Playwright em TypeScript, criando rotinas otimizadas para execução local rápida que aceleraram validações no dia a dia.</div>
-                                </div>
-                                <div class="exp-pillar">
-                                    <i class="fa-solid fa-database exp-pillar-icon"></i>
-                                    <div data-i18n="exp_inter_b2" data-i18n-html="true"><strong>Massa de Dados e Ambientes:</strong> Vivência sólida em ambientes UAT e Staging com manipulação de dados para construção de cenários de teste realistas e rastreáveis.</div>
-                                </div>
-                                <div class="exp-pillar">
-                                    <i class="fa-solid fa-money-check-dollar exp-pillar-icon"></i>
-                                    <div data-i18n="exp_inter_b3" data-i18n-html="true"><strong>Domínio de Crédito Consignado:</strong> Atuação em diferentes modalidades de crédito consignado (SIAPE, CLT/Privado e Leilão INSS), garantindo testes eficientes em WebView, aplicativos mobile (iOS e Android) e plataformas web.</div>
-                                </div>
-                            </div>
+                                <ul class="exp-list">
+                                    <li data-i18n="exp_inter_b1" data-i18n-html="true"><strong>Automação Playwright (TS):</strong> rotinas locais rápidas acelerando validações críticas.</li>
+                                    <li data-i18n="exp_inter_b2" data-i18n-html="true"><strong>Crédito Consignado (SIAPE, CLT, INSS):</strong> cobertura Web, WebView e apps iOS/Android.</li>
+                                    <li data-i18n="exp_inter_b3" data-i18n-html="true"><strong>Staging/UAT &amp; Produto:</strong> massa rastreável e atuação como <strong>substituto do PO</strong> em ausências.</li>
+                                </ul>
 
-                            <div class="exp-callout">
-                                <i class="fa-solid fa-user-shield"></i>
-                                <div data-i18n="exp_inter_highlight" data-i18n-html="true">
-                                    <strong>Responsabilidade de Produto:</strong> Atuação proativa assumindo a responsabilidade da qualidade ponta a ponta, inclusive substituindo o Product Owner (PO) durante seus períodos de ausência.
+                                <div class="exp-tags">
+                                    <span>Playwright</span>
+                                    <span>TypeScript</span>
+                                    <span>iOS &amp; Android</span>
+                                    <span>WebView</span>
+                                    <span>UAT &amp; Staging</span>
                                 </div>
                             </div>
-
-                            <div class="exp-tags">
-                                <span>Playwright</span>
-                                <span>TypeScript</span>
-                                <span>Crédito Consignado</span>
-                                <span>Mobile (iOS & Android)</span>
-                                <span>WebView</span>
-                                <span>UAT & Staging</span>
-                                <span>Product Owner Substitute</span>
-                            </div>
-                        </div>
+                        </article>
 
                         <!-- 3. 123MILHAS -->
-                        <div class="exp-card glass">
-                            <div class="exp-card-header">
-                                <div class="exp-company-group">
-                                    <h3 class="exp-company-name">123milhas</h3>
-                                    <span class="exp-badge travel">TRAVEL TECH</span>
+                        <article class="timeline-item">
+                            <div class="timeline-node travel" aria-hidden="true"></div>
+                            <div class="exp-card">
+                                <div class="exp-head">
+                                    <div class="exp-title-wrap">
+                                        <h3 class="exp-company">123milhas</h3>
+                                        <span class="exp-role" data-i18n="exp_123_role">Engenheiro de Teste / QA</span>
+                                    </div>
+                                    <span class="exp-date" data-i18n="exp_123_date">Ago 2022 — Nov 2023</span>
                                 </div>
-                                <div class="exp-meta">
-                                    <i class="fa-regular fa-calendar"></i>
-                                    <span data-i18n="exp_123_date">Agosto de 2022 — Novembro de 2023 (1 ano 4 meses)</span> • 
-                                    <span data-i18n="exp_123_loc">Belo Horizonte, MG</span>
-                                </div>
-                            </div>
-                            
-                            <div class="exp-role-title" data-i18n="exp_123_role">Engenheiro de Teste / QA</div>
 
-                            <div class="exp-pillars">
-                                <div class="exp-pillar">
-                                    <i class="fa-solid fa-network-wired exp-pillar-icon"></i>
-                                    <div data-i18n="exp_123_b1" data-i18n-html="true"><strong>Testes de APIs & Microsserviços:</strong> Aplicação de testes de acordo com a demanda de cada cenário, com forte foco em testes de APIs REST e integridade de integrações.</div>
-                                </div>
-                                <div class="exp-pillar">
-                                    <i class="fa-brands fa-jenkins exp-pillar-icon"></i>
-                                    <div data-i18n="exp_123_b2" data-i18n-html="true"><strong>Esteiras CI/CD & Ambientes:</strong> Configuração e manutenção de ambientes de teste utilizando Git e pipelines Jenkins.</div>
-                                </div>
-                                <div class="exp-pillar">
-                                    <i class="fa-solid fa-list-check exp-pillar-icon"></i>
-                                    <div data-i18n="exp_123_b3" data-i18n-html="true"><strong>BDD & Bancos de Dados:</strong> Manipulação de banco de dados no ambiente de teste, criação de cenários de teste BDD com Gherkin e revisão técnica de testes elaborados por outros QAs.</div>
-                                </div>
-                            </div>
+                                <ul class="exp-list">
+                                    <li data-i18n="exp_123_b1" data-i18n-html="true"><strong>APIs REST &amp; Integrações:</strong> validação de contratos em fluxos de alto volume.</li>
+                                    <li data-i18n="exp_123_b2" data-i18n-html="true"><strong>CI/CD &amp; SQL:</strong> ambientes via Git/Jenkins e manipulação direta de bancos de teste.</li>
+                                    <li data-i18n="exp_123_b3" data-i18n-html="true"><strong>BDD &amp; Peer Review:</strong> cenários Gherkin e revisão técnica de testes do time de QA.</li>
+                                </ul>
 
-                            <div class="exp-tags">
-                                <span>API Testing</span>
-                                <span>Jenkins CI/CD</span>
-                                <span>BDD Gherkin</span>
-                                <span>SQL & Databases</span>
-                                <span>Git</span>
+                                <div class="exp-tags">
+                                    <span>REST APIs</span>
+                                    <span>Jenkins</span>
+                                    <span>BDD Gherkin</span>
+                                    <span>SQL</span>
+                                </div>
                             </div>
-                        </div>
+                        </article>
 
                         <!-- 4. FOR PEOPLE SOFTWARES -->
-                        <div class="exp-card glass">
-                            <div class="exp-card-header">
-                                <div class="exp-company-group">
-                                    <h3 class="exp-company-name">For People Softwares</h3>
-                                    <span class="exp-badge lead">TECH LEAD • QA</span>
+                        <article class="timeline-item">
+                            <div class="timeline-node lead" aria-hidden="true"></div>
+                            <div class="exp-card">
+                                <div class="exp-head">
+                                    <div class="exp-title-wrap">
+                                        <h3 class="exp-company">For People Softwares</h3>
+                                        <span class="exp-role" data-i18n="exp_forpeople_role">Analista de QA &amp; Tech Lead</span>
+                                    </div>
+                                    <span class="exp-date" data-i18n="exp_forpeople_date">Abr 2021 — Ago 2022</span>
                                 </div>
-                                <div class="exp-meta">
-                                    <i class="fa-regular fa-calendar"></i>
-                                    <span data-i18n="exp_forpeople_date">Abril de 2021 — Agosto de 2022 (1 ano 5 meses)</span> • 
-                                    <span data-i18n="exp_forpeople_loc">Belo Horizonte, MG</span>
-                                </div>
-                            </div>
-                            
-                            <div class="exp-role-title" data-i18n="exp_forpeople_role">Analista de Teste / QA & TechLead</div>
 
-                            <div class="exp-pillars">
-                                <div class="exp-pillar">
-                                    <i class="fa-solid fa-users exp-pillar-icon"></i>
-                                    <div data-i18n="exp_forpeople_b1" data-i18n-html="true"><strong>Aplicações de Alta Escala:</strong> Garantia de qualidade em software Web e aplicativo Mobile atendendo a mais de 43 mil acessos simultâneos de clientes.</div>
-                                </div>
-                                <div class="exp-pillar">
-                                    <i class="fa-solid fa-gauge-high exp-pillar-icon"></i>
-                                    <div data-i18n="exp_forpeople_b2" data-i18n-html="true"><strong>Testes Multimodais:</strong> Execução de testes de stress, performance, caixa-preta, usabilidade e testes de integração em qualquer nova funcionalidade.</div>
-                                </div>
-                                <div class="exp-pillar">
-                                    <i class="fa-solid fa-bug-slash exp-pillar-icon"></i>
-                                    <div data-i18n="exp_forpeople_b3" data-i18n-html="true"><strong>Mapeamento de Causa-Raiz:</strong> Validação de todos os bugs reportados pelo setor técnico, busca da causa-raiz e mapeamento da solução diretamente para os desenvolvedores.</div>
-                                </div>
-                            </div>
+                                <ul class="exp-list">
+                                    <li data-i18n="exp_forpeople_b1" data-i18n-html="true"><strong>43k+ acessos:</strong> testes de stress, performance, integração e caixa-preta (Web &amp; Mobile).</li>
+                                    <li data-i18n="exp_forpeople_b2" data-i18n-html="true"><strong>Tech Lead (Jul/2021 – Mar/2022):</strong> triagem de incidentes críticos, causa-raiz e mapeamento para devs.</li>
+                                </ul>
 
-                            <div class="exp-callout">
-                                <i class="fa-solid fa-code-fork"></i>
-                                <div data-i18n="exp_forpeople_highlight" data-i18n-html="true">
-                                    <strong>Atuação como TechLead:</strong> Liderança técnica (Julho de 2021 — Março de 2022) na análise e validação de erros e bugs críticos reportados por usuários no sistema.
+                                <div class="exp-tags">
+                                    <span>Tech Lead</span>
+                                    <span>Stress &amp; Perf.</span>
+                                    <span>Web &amp; Mobile</span>
+                                    <span data-i18n="tag_rca">Causa-Raiz</span>
                                 </div>
                             </div>
+                        </article>
+                    </div>
 
-                            <div class="exp-tags">
-                                <span>Tech Lead</span>
-                                <span>Stress & Performance</span>
-                                <span>Caixa-Preta</span>
-                                <span>Web & Mobile</span>
-                                <span>Mapeamento de Bugs</span>
+                    <!-- Compact Earlier Foundation -->
+                    <div class="foundation-row">
+                        <div class="foundation-item">
+                            <div class="foundation-head">
+                                <strong>Stefanini Brasil (Vallourec)</strong>
+                                <span data-i18n="exp_stefanini_date">Fev 2020 — Dez 2020 • Remoto</span>
                             </div>
+                            <p data-i18n="exp_stefanini_desc">Analista de Sistemas — Redes WAN/VPN, servidores, backup e segurança em operações industriais.</p>
                         </div>
-
-                        <!-- 5. STEFANINI BRASIL -->
-                        <div class="exp-card glass">
-                            <div class="exp-card-header">
-                                <div class="exp-company-group">
-                                    <h3 class="exp-company-name">Stefanini Brasil</h3>
-                                    <span class="exp-badge infra">INFRA & SEGURANÇA</span>
-                                </div>
-                                <div class="exp-meta">
-                                    <i class="fa-regular fa-calendar"></i>
-                                    <span data-i18n="exp_stefanini_date">Fevereiro de 2020 — Dezembro de 2020 (11 meses)</span> • 
-                                    <span data-i18n="exp_stefanini_loc">Brumadinho, MG</span>
-                                </div>
+                        <div class="foundation-item">
+                            <div class="foundation-head">
+                                <strong>AeC (Terra)</strong>
+                                <span data-i18n="exp_aec_date">Mai 2018 — Fev 2020 • BH, MG</span>
                             </div>
-                            
-                            <div class="exp-role-title" data-i18n="exp_stefanini_role">Analista de Sistemas (Vallourec)</div>
-
-                            <div class="exp-pillars">
-                                <div class="exp-pillar">
-                                    <i class="fa-solid fa-server exp-pillar-icon"></i>
-                                    <div data-i18n="exp_stefanini_b1" data-i18n-html="true"><strong>Infraestrutura & Redes:</strong> Foco em infraestrutura de redes WAN/VPN, servidores e sistemas operacionais para grandes operações industriais da Vallourec.</div>
-                                </div>
-                                <div class="exp-pillar">
-                                    <i class="fa-solid fa-shield-halved exp-pillar-icon"></i>
-                                    <div data-i18n="exp_stefanini_b2" data-i18n-html="true"><strong>Segurança & Continuidade:</strong> Gestão de hardware, software, rotinas de backup, controle de acesso e conectividade segura garantindo a continuidade do negócio.</div>
-                                </div>
-                            </div>
-
-                            <div class="exp-tags">
-                                <span>Infraestrutura</span>
-                                <span>Redes WAN/VPN</span>
-                                <span>Servidores</span>
-                                <span>Segurança da Informação</span>
-                            </div>
-                        </div>
-
-                        <!-- 6. AEC -->
-                        <div class="exp-card glass">
-                            <div class="exp-card-header">
-                                <div class="exp-company-group">
-                                    <h3 class="exp-company-name">AeC</h3>
-                                    <span class="exp-badge ops">LIDERANÇA & SUPORTE</span>
-                                </div>
-                                <div class="exp-meta">
-                                    <i class="fa-regular fa-calendar"></i>
-                                    <span data-i18n="exp_aec_date">Maio de 2018 — Fevereiro de 2020 (1 ano 11 meses)</span> • 
-                                    <span data-i18n="exp_aec_loc">Belo Horizonte, MG</span>
-                                </div>
-                            </div>
-                            
-                            <div class="exp-role-title" data-i18n="exp_aec_role">Supervisor de Assistência Técnica & Suporte N1/N2</div>
-
-                            <div class="exp-pillars">
-                                <div class="exp-pillar">
-                                    <i class="fa-solid fa-user-gear exp-pillar-icon"></i>
-                                    <div data-i18n="exp_aec_b1" data-i18n-html="true"><strong>Supervisão Técnica:</strong> Liderança e supervisão de equipe técnica de assistência (Junho/2019 — Fevereiro/2020).</div>
-                                </div>
-                                <div class="exp-pillar">
-                                    <i class="fa-solid fa-globe exp-pillar-icon"></i>
-                                    <div data-i18n="exp_aec_b2" data-i18n-html="true"><strong>Suporte Nível 2 (Terra):</strong> Diagnóstico técnico para soluções de hospedagem, domínios, zonas de DNS e serviços de e-mail corporativos e residenciais.</div>
-                                </div>
-                            </div>
-
-                            <div class="exp-tags">
-                                <span>Liderança de Equipe</span>
-                                <span>Suporte N1 & N2</span>
-                                <span>Hospedagem & DNS</span>
-                                <span>Gestão de Incidentes</span>
-                            </div>
+                            <p data-i18n="exp_aec_desc">Supervisor de Assistência Técnica &amp; Suporte N1/N2 — Liderança técnica, DNS, hospedagem e domínios.</p>
                         </div>
                     </div>
                 </div>
             </section>
 
-            <!-- CASES DE ENGENHARIA & QA (PADRÃO 2x2 UNIFORME) -->
+            <!-- CASES DE ENGENHARIA & IA -->
             <section id="projects" class="section reveal">
                 <div class="container">
                     <div class="section-header">
-                        <span class="section-eyebrow">// CASES TÉCNICOS & ARQUITETURA</span>
-                        <h2 class="section-title" data-i18n="projects_title">Cases de Engenharia & Automação</h2>
-                        <p class="section-subtitle" data-i18n="projects_subtitle">Casos reais de arquitetura de testes, automação E2E de alta resiliência e soluções de Inteligência Artificial.</p>
+                        <span class="section-eyebrow" data-i18n="projects_eyebrow">// CASES &amp; ARQUITETURA</span>
+                        <h2 class="section-title" data-i18n="projects_title">Projetos em Destaque</h2>
                     </div>
 
                     <div class="cases-grid">
-                        <!-- CASE 1: PLAYWRIGHT TRAVEL SUITE (CORPORATIVO PAYTRACK) -->
-                        <div class="case-card" data-project="playwright_travel">
-                            <div class="case-img-wrap">
-                                <span class="case-type-badge corp"><i class="fa-solid fa-building-shield"></i> <span data-i18n="project_travel_badge">Caso Corporativo • Paytrack</span></span>
-                                <img src="assets/cases/playwright_travel.jpg" alt="Travel Verticals — Suíte E2E Playwright">
+                        <!-- CASE 1: AI SUPPORT AGENT -->
+                        <article class="case-card featured" data-project="rag_jira_ai">
+                            <div class="case-cover cover-rag" aria-hidden="true">
+                                <div class="cover-top">
+                                    <span class="cover-kicker" data-i18n="project_rag_badge">Paytrack • IA &amp; RAG</span>
+                                    <i class="fa-solid fa-brain cover-icon"></i>
+                                </div>
+                                <div class="cover-hero">
+                                    <span class="cover-big emerald">18 → 2</span>
+                                    <span class="cover-sub" data-i18n="cover_rag_sub">chamados/mês p/ Dev (-89%)</span>
+                                </div>
+                                <div class="cover-flow">
+                                    <span>Jira + Confluence</span>
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                    <span>RAG AI</span>
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                    <span data-i18n="flow_support">Suporte N1/N2</span>
+                                </div>
                             </div>
                             <div class="case-body">
-                                <h3 class="case-title" data-i18n="project_travel_title">Travel Verticals — Suíte E2E Playwright & Vitest</h3>
-                                <p class="case-desc" data-i18n="project_travel_desc">Arquitetura de testes automatizados E2E cobrindo 4 verticais críticas (Aéreo, Hotéis, Rodoviário e Carros) com mais de 100 cenários de fluxos transacionais, mocks de parceiros e homologação contínua.</p>
-                                <div class="case-tags">
-                                    <span>Playwright</span>
-                                    <span>Vitest</span>
-                                    <span>TypeScript</span>
-                                    <span>E2E Resiliente</span>
-                                </div>
+                                <h3 class="case-title" data-i18n="project_rag_title">AI Support Agent — RAG + Jira &amp; Confluence</h3>
+                                <p class="case-desc" data-i18n="project_rag_desc">Chat LLM com scraping contínuo de bugs resolvidos que alimenta o suporte N1/N2 em tempo real.</p>
                                 <div class="case-footer">
-                                    <span class="case-confidential-pill"><i class="fa-solid fa-lock"></i> Código Corporativo</span>
-                                    <button class="case-action-btn"><i class="fa-solid fa-circle-info"></i> <span data-i18n="cta_view_arch">Ver Arquitetura →</span></button>
+                                    <span class="case-nda"><i class="fa-solid fa-lock" aria-hidden="true"></i> <span data-i18n="label_corp_nda">Corporativo (NDA)</span></span>
+                                    <button type="button" class="case-action-btn" data-open-project="rag_jira_ai">
+                                        <span data-i18n="cta_view_arch">Ver Arquitetura</span>
+                                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                                    </button>
                                 </div>
                             </div>
-                        </div>
+                        </article>
 
-                        <!-- CASE 2: AI SUPPORT AGENT (CORPORATIVO PAYTRACK) -->
-                        <div class="case-card" data-project="rag_jira_ai">
-                            <div class="case-img-wrap">
-                                <span class="case-type-badge corp"><i class="fa-solid fa-brain"></i> <span data-i18n="project_rag_badge">IA & RAG Corporativo • Paytrack</span></span>
-                                <img src="assets/cases/rag_jira_ai.jpg" alt="AI Support Agent — RAG + Scraping Jira">
+                        <!-- CASE 2: PLAYWRIGHT TRAVEL SUITE -->
+                        <article class="case-card" data-project="playwright_travel">
+                            <div class="case-cover cover-travel" aria-hidden="true">
+                                <div class="cover-top">
+                                    <span class="cover-kicker" data-i18n="project_travel_badge">Paytrack • E2E</span>
+                                    <i class="fa-solid fa-vial-circle-check cover-icon"></i>
+                                </div>
+                                <div class="cover-hero">
+                                    <span class="cover-big cyan">100+ E2E</span>
+                                    <span class="cover-sub" data-i18n="cover_travel_sub">Playwright &amp; Vitest • 4 Verticais</span>
+                                </div>
+                                <div class="cover-flow">
+                                    <span data-i18n="flow_air">Aéreo</span>
+                                    <span data-i18n="flow_hotels">Hotéis</span>
+                                    <span data-i18n="flow_bus">Rodoviário</span>
+                                    <span data-i18n="flow_cars">Carros</span>
+                                </div>
                             </div>
                             <div class="case-body">
-                                <h3 class="case-title" data-i18n="project_rag_title">AI Support Agent — RAG + Scraping Jira & Confluence</h3>
-                                <p class="case-desc" data-i18n="project_rag_desc">Sistema proprietário de IA Generativa que cruza chamados históricos de bugs resolvidos e bases de conhecimento para acelerar em tempo real o atendimento das equipes de suporte N1 e N2.</p>
-                                <div class="case-tags">
-                                    <span>Python</span>
-                                    <span>LLM & RAG</span>
-                                    <span>Web Scraping</span>
-                                    <span>Jira API</span>
-                                </div>
+                                <h3 class="case-title" data-i18n="project_travel_title">Travel Verticals — Suíte Playwright &amp; Vitest</h3>
+                                <p class="case-desc" data-i18n="project_travel_desc">Automação de pesquisa, reserva, emissão e cancelamento aliada à homologação de integradores.</p>
                                 <div class="case-footer">
-                                    <span class="case-confidential-pill"><i class="fa-solid fa-lock"></i> Código Corporativo</span>
-                                    <button class="case-action-btn"><i class="fa-solid fa-circle-info"></i> <span data-i18n="cta_view_arch">Ver Arquitetura →</span></button>
+                                    <span class="case-nda"><i class="fa-solid fa-lock" aria-hidden="true"></i> <span data-i18n="label_corp_nda">Corporativo (NDA)</span></span>
+                                    <button type="button" class="case-action-btn" data-open-project="playwright_travel">
+                                        <span data-i18n="cta_view_arch">Ver Arquitetura</span>
+                                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                                    </button>
                                 </div>
                             </div>
-                        </div>
+                        </article>
 
-                        <!-- CASE 3: BANKING QA SUITE (CORPORATIVO BANCO INTER) -->
-                        <div class="case-card" data-project="banking_qa_suite">
-                            <div class="case-img-wrap">
-                                <span class="case-type-badge corp"><i class="fa-solid fa-landmark"></i> <span data-i18n="project_banking_badge">Caso Corporativo • Banco Inter</span></span>
-                                <img src="assets/cases/banking_qa_suite.jpg" alt="Consignado Banking — Suíte Mobile & WebView">
-                            </div>
-                            <div class="case-body">
-                                <h3 class="case-title" data-i18n="project_banking_title">Consignado Banking — Suíte Mobile & WebView</h3>
-                                <p class="case-desc" data-i18n="project_banking_desc">Estratégia completa de testes em Crédito Consignado (SIAPE, CLT, Leilão INSS) abrangendo plataformas Web, WebView e apps nativos iOS/Android com provisionamento de dados realistas em UAT e Staging.</p>
-                                <div class="case-tags">
-                                    <span>Mobile iOS/Android</span>
+                        <!-- CASE 3: BANKING QA SUITE -->
+                        <article class="case-card" data-project="banking_qa_suite">
+                            <div class="case-cover cover-banking" aria-hidden="true">
+                                <div class="cover-top">
+                                    <span class="cover-kicker" data-i18n="project_banking_badge">Banco Inter • Fintech</span>
+                                    <i class="fa-solid fa-landmark cover-icon"></i>
+                                </div>
+                                <div class="cover-hero">
+                                    <span class="cover-big amber">SIAPE • CLT • INSS</span>
+                                    <span class="cover-sub" data-i18n="cover_banking_sub">Crédito Consignado &amp; PO Ownership</span>
+                                </div>
+                                <div class="cover-flow">
+                                    <span>Web</span>
                                     <span>WebView</span>
-                                    <span>UAT & Staging</span>
-                                    <span>Crédito Consignado</span>
-                                </div>
-                                <div class="case-footer">
-                                    <span class="case-confidential-pill"><i class="fa-solid fa-lock"></i> Código Corporativo</span>
-                                    <button class="case-action-btn"><i class="fa-solid fa-circle-info"></i> <span data-i18n="cta_view_arch">Ver Arquitetura →</span></button>
+                                    <span>iOS</span>
+                                    <span>Android</span>
                                 </div>
                             </div>
-                        </div>
+                            <div class="case-body">
+                                <h3 class="case-title" data-i18n="project_banking_title">Crédito Consignado — Matriz Multiplataforma</h3>
+                                <p class="case-desc" data-i18n="project_banking_desc">Qualidade em fluxos regulados com Playwright/TS, massa UAT/Staging e cobertura de PO.</p>
+                                <div class="case-footer">
+                                    <span class="case-nda"><i class="fa-solid fa-lock" aria-hidden="true"></i> <span data-i18n="label_corp_nda">Corporativo (NDA)</span></span>
+                                    <button type="button" class="case-action-btn" data-open-project="banking_qa_suite">
+                                        <span data-i18n="cta_view_arch">Ver Arquitetura</span>
+                                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </article>
 
-                        <!-- CASE 4: APIFLOW TESTER (OPEN SOURCE GITHUB) -->
-                        <div class="case-card" data-project="apiflow">
-                            <div class="case-img-wrap">
-                                <span class="case-type-badge oss"><i class="fa-brands fa-github"></i> <span data-i18n="project_apiflow_badge">Open Source • GitHub</span></span>
-                                <img src="apitesteflow/456168149-1108bcc0-35a7-438c-9d58-081b73e78ea0.png" alt="APIFlowTester">
+                        <!-- CASE 4: APIFLOW TESTER -->
+                        <article class="case-card" data-project="apiflow">
+                            <div class="case-cover cover-oss" aria-hidden="true">
+                                <div class="cover-top">
+                                    <span class="cover-kicker" data-i18n="project_apiflow_badge">Open Source • GitHub</span>
+                                    <i class="fa-brands fa-github cover-icon"></i>
+                                </div>
+                                <div class="cover-hero">
+                                    <span class="cover-big violet">API Flow</span>
+                                    <span class="cover-sub" data-i18n="cover_oss_sub">Orquestrador Visual Drag &amp; Drop</span>
+                                </div>
+                                <div class="cover-flow">
+                                    <span>GET / POST</span>
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                    <span>Chain Vars</span>
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                    <span>200 OK</span>
+                                </div>
                             </div>
                             <div class="case-body">
                                 <h3 class="case-title" data-i18n="project_apiflow_title">APIFlowTester — Orquestrador Visual de APIs</h3>
-                                <p class="case-desc" data-i18n="project_apiflow_desc">Ferramenta open-source para modelagem visual drag-and-drop de fluxos de testes de integração e validação de requisições de APIs REST com execução em tempo real.</p>
-                                <div class="case-tags">
-                                    <span>React</span>
-                                    <span>API Testing</span>
-                                    <span>Drag & Drop</span>
-                                    <span>Open Source</span>
-                                </div>
+                                <p class="case-desc" data-i18n="project_apiflow_desc">Ferramenta React drag-and-drop para modelar e executar fluxos encadeados de APIs REST.</p>
                                 <div class="case-footer">
-                                    <a href="https://github.com/arthurperdigao/APIFlowTester" target="_blank" class="case-repo-link" onclick="event.stopPropagation()">
-                                        <i class="fa-brands fa-github"></i> <span>Ver no GitHub</span>
+                                    <a href="https://github.com/arthurperdigao/APIFlowTester" target="_blank" rel="noopener noreferrer" class="case-repo-link">
+                                        <i class="fa-brands fa-github" aria-hidden="true"></i>
+                                        <span data-i18n="cta_github">GitHub</span>
                                     </a>
-                                    <button class="case-action-btn"><i class="fa-solid fa-circle-info"></i> <span data-i18n="cta_view_details">Ver Detalhes →</span></button>
+                                    <button type="button" class="case-action-btn" data-open-project="apiflow">
+                                        <span data-i18n="cta_view_details">Ver Detalhes</span>
+                                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                                    </button>
                                 </div>
                             </div>
-                        </div>
+                        </article>
                     </div>
                 </div>
             </section>
 
-            <!-- TECH STACK & CERTIFICAÇÕES -->
+            <!-- TECH STACK & EDUCATION (SEPARATED BY TOPIC WITH LOGOS) -->
             <section id="stack" class="section reveal">
                 <div class="container">
                     <div class="section-header">
-                        <span class="section-eyebrow">// TECNOLOGIAS & FERRAMENTAS</span>
-                        <h2 class="section-title" data-i18n="stack_title">Tech Stack & Competências</h2>
-                        <p class="section-subtitle" data-i18n="stack_subtitle">Tecnologias, padrões de engenharia e certificações aplicadas na construção de sistemas confiáveis.</p>
+                        <span class="section-eyebrow" data-i18n="stack_eyebrow">// STACK &amp; COMPETÊNCIAS</span>
+                        <h2 class="section-title" data-i18n="stack_title">Tech Stack &amp; Formação</h2>
                     </div>
 
-                    <div class="stack-sections-wrap">
-                        <!-- Automação & Qualidade -->
-                        <div class="stack-category-block">
-                            <div class="stack-cat-heading" data-i18n="stack_cat_qa">// AUTOMAÇÃO & QUALIDADE DE SOFTWARE</div>
-                            <div class="stack-grid-uniform">
-                                <div class="stack-card-item">
-                                    <i class="fa-solid fa-vial-circle-check"></i>
+                    <div class="stack-topics">
+                        <!-- 1. Automação & QA -->
+                        <div class="stack-topic">
+                            <h3 class="stack-topic-title" data-i18n="stack_cat_qa">// AUTOMAÇÃO &amp; QUALIDADE</h3>
+                            <div class="stack-logo-grid">
+                                <div class="tech-tile brand-playwright">
+                                    <svg class="tech-logo" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5.4 4.4C3.3 5 1.8 7.1 2.3 10c.6 3.5 3.6 7.3 6.7 7.6 2.1.2 3.7-1.1 4.1-3.2l-1.9-.6c-.2 1.2-.9 1.9-2 1.8-1.6-.2-3.6-2.8-4.1-5.5-.3-1.6.3-2.9 1.6-3.2 1-.2 2.2.2 3.1 1L11 6.4C9.5 4.7 7.5 3.9 5.4 4.4zm13.1 1.1c-2-.4-4.1.4-5.4 2l1.3 1.4c.9-.9 2.1-1.4 3.2-1.2 1.3.3 2 1.5 1.7 3.1-.5 2.7-2.5 5.4-4.1 5.6-1.1.1-1.8-.6-2-1.8l-1.9.6c.4 2.1 2 3.5 4.2 3.3 3-.3 6-4.2 6.6-7.7.5-2.8-1-4.8-3.6-5.3z"/></svg>
                                     <span>Playwright</span>
                                 </div>
-                                <div class="stack-card-item">
-                                    <i class="fa-brands fa-js"></i>
+                                <div class="tech-tile brand-ts">
+                                    <svg class="tech-logo" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="currentColor" d="M6.4 11.2h5.2v1.4H9.8V18H8.2v-5.4H6.4v-1.4zm6.4 5.3c.6.4 1.4.6 2.1.6.9 0 1.4-.3 1.4-.9 0-.5-.4-.8-1.4-1.1-1.4-.4-2.3-1-2.3-2.2 0-1.3 1.1-2.2 2.8-2.2.9 0 1.7.2 2.3.5l-.5 1.3c-.5-.3-1.1-.5-1.8-.5-.8 0-1.2.3-1.2.8 0 .5.4.7 1.5 1.1 1.5.5 2.3 1.1 2.3 2.3 0 1.4-1.1 2.3-3 2.3-1 0-2-.3-2.6-.7l.4-1.3z"/></svg>
                                     <span>TypeScript</span>
                                 </div>
-                                <div class="stack-card-item">
-                                    <i class="fa-brands fa-square-js"></i>
+                                <div class="tech-tile brand-js">
+                                    <svg class="tech-logo" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="currentColor" d="M9.8 11v4.7c0 1.5-.8 2.4-2.4 2.4-.7 0-1.3-.2-1.8-.4l.4-1.3c.3.2.7.3 1.1.3.7 0 1.1-.3 1.1-1.1V11h1.6zm2.3 5.5c.6.4 1.4.6 2.1.6.9 0 1.4-.3 1.4-.9 0-.5-.4-.8-1.4-1.1-1.4-.4-2.3-1-2.3-2.2 0-1.3 1.1-2.2 2.8-2.2.9 0 1.7.2 2.3.5l-.5 1.3c-.5-.3-1.1-.5-1.8-.5-.8 0-1.2.3-1.2.8 0 .5.4.7 1.5 1.1 1.5.5 2.3 1.1 2.3 2.3 0 1.4-1.1 2.3-3 2.3-1 0-2-.3-2.6-.7l.4-1.3z"/></svg>
                                     <span>JavaScript</span>
                                 </div>
-                                <div class="stack-card-item">
-                                    <i class="fa-solid fa-bolt-lightning"></i>
+                                <div class="tech-tile brand-vitest">
+                                    <i class="fa-solid fa-bolt-lightning" aria-hidden="true"></i>
                                     <span>Vitest</span>
                                 </div>
-                                <div class="stack-card-item">
-                                    <i class="fa-solid fa-network-wired"></i>
-                                    <span>API Testing</span>
+                                <div class="tech-tile">
+                                    <i class="fa-solid fa-network-wired" aria-hidden="true"></i>
+                                    <span>REST APIs</span>
                                 </div>
-                                <div class="stack-card-item">
-                                    <i class="fa-solid fa-list-check"></i>
-                                    <span>BDD Gherkin</span>
+                                <div class="tech-tile">
+                                    <i class="fa-solid fa-list-check" aria-hidden="true"></i>
+                                    <span>BDD / Gherkin</span>
                                 </div>
                             </div>
                         </div>
 
-                        <!-- Inteligência Artificial & Dados -->
-                        <div class="stack-category-block">
-                            <div class="stack-cat-heading" data-i18n="stack_cat_ai">// INTELIGÊNCIA ARTIFICIAL & DADOS</div>
-                            <div class="stack-grid-uniform">
-                                <div class="stack-card-item">
-                                    <i class="fa-solid fa-robot"></i>
+                        <!-- 2. IA Generativa & Dados -->
+                        <div class="stack-topic">
+                            <h3 class="stack-topic-title" data-i18n="stack_cat_ai">// IA GENERATIVA &amp; DADOS</h3>
+                            <div class="stack-logo-grid">
+                                <div class="tech-tile brand-ai">
+                                    <i class="fa-solid fa-robot" aria-hidden="true"></i>
                                     <span>LLM Agents</span>
                                 </div>
-                                <div class="stack-card-item">
-                                    <i class="fa-solid fa-brain"></i>
+                                <div class="tech-tile brand-ai">
+                                    <i class="fa-solid fa-brain" aria-hidden="true"></i>
                                     <span>RAG Systems</span>
                                 </div>
-                                <div class="stack-card-item">
-                                    <i class="fa-solid fa-spider"></i>
+                                <div class="tech-tile">
+                                    <i class="fa-solid fa-spider" aria-hidden="true"></i>
                                     <span>Web Scraping</span>
                                 </div>
-                                <div class="stack-card-item">
-                                    <i class="fa-brands fa-python"></i>
+                                <div class="tech-tile brand-python">
+                                    <i class="fa-brands fa-python" aria-hidden="true"></i>
                                     <span>Python</span>
                                 </div>
-                                <div class="stack-card-item">
-                                    <i class="fa-solid fa-database"></i>
-                                    <span>SQL / Postgres</span>
+                                <div class="tech-tile">
+                                    <i class="fa-solid fa-database" aria-hidden="true"></i>
+                                    <span>SQL / Databases</span>
                                 </div>
-                                <div class="stack-card-item">
-                                    <i class="fa-solid fa-memory"></i>
-                                    <span>Redis</span>
+                                <div class="tech-tile brand-react">
+                                    <i class="fa-brands fa-react" aria-hidden="true"></i>
+                                    <span>React</span>
                                 </div>
                             </div>
                         </div>
 
-                        <!-- CI/CD, Cloud & Ambientes -->
-                        <div class="stack-category-block">
-                            <div class="stack-cat-heading" data-i18n="stack_cat_devops">// CI/CD, CLOUD & AMBIENTES</div>
-                            <div class="stack-grid-uniform">
-                                <div class="stack-card-item">
-                                    <i class="fa-brands fa-jenkins"></i>
+                        <!-- 3. CI/CD, Cloud & Plataformas -->
+                        <div class="stack-topic">
+                            <h3 class="stack-topic-title" data-i18n="stack_cat_devops">// CI/CD, CLOUD &amp; PLATAFORMAS</h3>
+                            <div class="stack-logo-grid">
+                                <div class="tech-tile brand-jenkins">
+                                    <i class="fa-brands fa-jenkins" aria-hidden="true"></i>
                                     <span>Jenkins</span>
                                 </div>
-                                <div class="stack-card-item">
-                                    <i class="fa-brands fa-git-alt"></i>
-                                    <span>Git / GitHub</span>
+                                <div class="tech-tile brand-git">
+                                    <i class="fa-brands fa-git-alt" aria-hidden="true"></i>
+                                    <span>Git &amp; GitHub</span>
                                 </div>
-                                <div class="stack-card-item">
-                                    <i class="fa-brands fa-aws"></i>
+                                <div class="tech-tile brand-aws">
+                                    <i class="fa-brands fa-aws" aria-hidden="true"></i>
                                     <span>AWS Cloud</span>
                                 </div>
-                                <div class="stack-card-item">
-                                    <i class="fa-brands fa-jira"></i>
-                                    <span>Jira</span>
+                                <div class="tech-tile brand-jira">
+                                    <i class="fa-brands fa-jira" aria-hidden="true"></i>
+                                    <span>Jira &amp; Confluence</span>
                                 </div>
-                                <div class="stack-card-item">
-                                    <i class="fa-brands fa-confluence"></i>
-                                    <span>Confluence</span>
+                                <div class="tech-tile">
+                                    <i class="fa-solid fa-server" aria-hidden="true"></i>
+                                    <span>Staging &amp; UAT</span>
                                 </div>
-                                <div class="stack-card-item">
-                                    <i class="fa-solid fa-server"></i>
-                                    <span>UAT & Staging</span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Domínios & Plataformas -->
-                        <div class="stack-category-block">
-                            <div class="stack-cat-heading" data-i18n="stack_cat_domain">// PLATAFORMAS & DOMÍNIOS DE NEGÓCIO</div>
-                            <div class="stack-grid-uniform">
-                                <div class="stack-card-item">
-                                    <i class="fa-solid fa-globe"></i>
-                                    <span>Web Apps</span>
-                                </div>
-                                <div class="stack-card-item">
-                                    <i class="fa-solid fa-mobile-screen-button"></i>
-                                    <span>Mobile Native</span>
-                                </div>
-                                <div class="stack-card-item">
-                                    <i class="fa-solid fa-window-maximize"></i>
-                                    <span>WebView</span>
-                                </div>
-                                <div class="stack-card-item">
-                                    <i class="fa-solid fa-money-check-dollar"></i>
-                                    <span>Fintech & Loans</span>
-                                </div>
-                                <div class="stack-card-item">
-                                    <i class="fa-solid fa-plane-departure"></i>
-                                    <span>Travel Systems</span>
-                                </div>
-                                <div class="stack-card-item">
-                                    <i class="fa-solid fa-shield-halved"></i>
-                                    <span>Test Strategy</span>
+                                <div class="tech-tile">
+                                    <i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i>
+                                    <span>Web &amp; Mobile</span>
                                 </div>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Certificações & Formação -->
-                    <div class="cert-block">
-                        <div class="stack-cat-heading" data-i18n="stack_cat_certs">// FORMAÇÃO ACADÊMICA & CERTIFICAÇÕES</div>
-                        <div class="cert-grid-uniform">
-                            <div class="cert-card-item">
-                                <div class="cert-card-top">
-                                    <i class="fa-solid fa-graduation-cap"></i>
-                                    <span class="cert-tag-pill">Graduação</span>
+                    <!-- Education & Technical Courses -->
+                    <div class="edu-block">
+                        <h3 class="stack-topic-title" data-i18n="stack_cat_certs">// FORMAÇÃO ACADÊMICA &amp; CURSOS</h3>
+                        <div class="edu-grid-3">
+                            <div class="edu-card">
+                                <div class="edu-card-top">
+                                    <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                                    <span class="edu-pill" data-i18n="pill_bachelor">Graduação</span>
                                 </div>
                                 <h4 data-i18n="cert_promove_bs">Bacharel em Sistemas de Informação</h4>
-                                <p data-i18n="cert_promove_bs_desc">Faculdades Promove (2017 - 2020) • Tecnologia em Sistemas de Informação</p>
+                                <p data-i18n="cert_promove_bs_desc">Faculdades Promove • 2017 – 2020</p>
                             </div>
 
-                            <div class="cert-card-item">
-                                <div class="cert-card-top">
-                                    <i class="fa-solid fa-network-wired"></i>
-                                    <span class="cert-tag-pill">Tecnólogo</span>
+                            <div class="edu-card">
+                                <div class="edu-card-top">
+                                    <i class="fa-solid fa-network-wired" aria-hidden="true"></i>
+                                    <span class="edu-pill" data-i18n="pill_tech">Tecnólogo</span>
                                 </div>
                                 <h4 data-i18n="cert_promove_net">Tecnologia em Sistemas de Redes</h4>
-                                <p data-i18n="cert_promove_net_desc">Faculdades Promove (2019 - 2020) • Infraestrutura, conectividade e segurança</p>
+                                <p data-i18n="cert_promove_net_desc">Faculdades Promove • 2019 – 2020</p>
                             </div>
 
-                            <div class="cert-card-item">
-                                <div class="cert-card-top">
-                                    <i class="fa-brands fa-aws"></i>
-                                    <span class="cert-tag-pill">AWS Certified</span>
+                            <div class="edu-card">
+                                <div class="edu-card-top">
+                                    <i class="fa-brands fa-aws" aria-hidden="true"></i>
+                                    <span class="edu-pill" data-i18n="pill_courses">Cursos</span>
                                 </div>
-                                <h4 data-i18n="cert_aws_cf">AWS Academy Cloud Foundations</h4>
-                                <p data-i18n="cert_aws_cf_desc">Amazon Web Services • Arquitetura de nuvem, computação distribuída e governança</p>
-                            </div>
-
-                            <div class="cert-card-item">
-                                <div class="cert-card-top">
-                                    <i class="fa-brands fa-aws"></i>
-                                    <span class="cert-tag-pill">AWS Cloud</span>
-                                </div>
-                                <h4 data-i18n="cert_aws_cc">Amazon AWS Cloud Computing</h4>
-                                <p data-i18n="cert_aws_cc_desc">Amazon Web Services • Serviços em nuvem, resiliência e escalabilidade</p>
-                            </div>
-
-                            <div class="cert-card-item">
-                                <div class="cert-card-top">
-                                    <i class="fa-solid fa-database"></i>
-                                    <span class="cert-tag-pill">Database</span>
-                                </div>
-                                <h4 data-i18n="cert_db">Database Foundations</h4>
-                                <p data-i18n="cert_db_desc">Modelagem relacional, manipulação SQL e integridade de dados</p>
-                            </div>
-
-                            <div class="cert-card-item">
-                                <div class="cert-card-top">
-                                    <i class="fa-brands fa-java"></i>
-                                    <span class="cert-tag-pill">Java Core</span>
-                                </div>
-                                <h4 data-i18n="cert_java">Java Foundations</h4>
-                                <p data-i18n="cert_java_desc">Orientação a objetos, algoritmos e fundamentos da plataforma Java</p>
+                                <h4 data-i18n="cert_courses_title">Cloud, Banco de Dados &amp; Java</h4>
+                                <p data-i18n="cert_courses_desc">AWS Academy Cloud Foundations • AWS Cloud Computing • Database &amp; Java Foundations</p>
                             </div>
                         </div>
                     </div>
                 </div>
             </section>
 
-            <!-- CONTACT SECTION (4 CARDS PADRONIZADOS) -->
+            <!-- CONTACT SECTION -->
             <section id="contact" class="section reveal">
                 <div class="container">
                     <div class="section-header">
-                        <span class="section-eyebrow">// CANAIS PROFISSIONAIS</span>
-                        <h2 class="section-title" data-i18n="contact_title">Vamos Conversar sobre Engenharia e Qualidade?</h2>
-                        <p class="section-subtitle" data-i18n="contact_subtitle">Aberto a conversas para posições corporativas de Engenheiro de Qualidade Sênior, SDET e QA Lead.</p>
+                        <span class="section-eyebrow" data-i18n="contact_eyebrow">// CONTATO</span>
+                        <h2 class="section-title" data-i18n="contact_title">Vamos Conversar</h2>
+                        <p class="section-subtitle" data-i18n="contact_subtitle">Troque ideias comigo sobre arquitetura de QA, automação E2E e IA aplicada.</p>
                     </div>
 
-                    <div class="contact-cards-grid">
-                        <!-- LINKEDIN -->
-                        <div class="contact-card-box">
-                            <div class="contact-icon-wrap"><i class="fa-brands fa-linkedin-in"></i></div>
-                            <h3 data-i18n="contact_linkedin_title">LinkedIn</h3>
-                            <p data-i18n="contact_linkedin_desc">Conectar e conversar profissionalmente</p>
-                            <a href="https://www.linkedin.com/in/arthur-perdig%C3%A3o-596b98185/" target="_blank" class="contact-action-link" data-i18n="contact_linkedin_cta">Acessar Perfil →</a>
-                        </div>
-
-                        <!-- GITHUB -->
-                        <div class="contact-card-box">
-                            <div class="contact-icon-wrap"><i class="fa-brands fa-github"></i></div>
-                            <h3 data-i18n="contact_github_title">GitHub</h3>
-                            <p data-i18n="contact_github_desc">Explorar códigos e repositórios de testes</p>
-                            <a href="https://github.com/arthurperdigao" target="_blank" class="contact-action-link" data-i18n="contact_github_cta">Ver Repositórios →</a>
-                        </div>
-
-                        <!-- EMAIL -->
-                        <div class="contact-card-box">
-                            <div class="contact-icon-wrap"><i class="fa-solid fa-envelope"></i></div>
-                            <h3 data-i18n="contact_email_title">E-mail Direto</h3>
-                            <p data-i18n="contact_email_desc">arthuradm2016@gmail.com</p>
-                            <button class="contact-action-link copy-email-btn" data-email="arthuradm2016@gmail.com" data-i18n="contact_email_cta">Copiar / Enviar E-mail →</button>
-                        </div>
-
-                        <!-- WHATSAPP / TELEFONE -->
-                        <div class="contact-card-box">
-                            <div class="contact-icon-wrap"><i class="fa-brands fa-whatsapp"></i></div>
-                            <h3 data-i18n="contact_whatsapp_title">WhatsApp / Telefone</h3>
-                            <p data-i18n="contact_whatsapp_desc">+55 (31) 98633-1106</p>
-                            <a href="https://wa.me/5531986331106?text=Olá%20Arthur,%20vi%20seu%20portfólio%20e%20gostaria%20de%20conversar%20sobre%20uma%20oportunidade%20de%20QA/SDET!" target="_blank" class="contact-action-link" data-i18n="contact_whatsapp_cta">Iniciar Conversa →</a>
-                        </div>
-                    </div>
-
-                    <!-- BANNER DE CURRÍCULO -->
-                    <div class="cv-banner-container">
-                        <div class="cv-banner-info">
-                            <h3 data-i18n="cv_banner_title">Acesse o Currículo Completo em PDF</h3>
-                            <p data-i18n="cv_banner_desc">Baixe o documento detalhado com todo o histórico corporativo, projetos, competências e certificações.</p>
-                        </div>
-                        <a href="Arthur_Perdigao_CV.pdf" download="Arthur_Perdigao_CV.pdf" class="primary-btn" target="_blank">
-                            <i class="fa-solid fa-file-arrow-down"></i> <span data-i18n="cv_banner_btn">Baixar Currículo (PDF)</span>
+                    <div class="contact-grid">
+                        <a href="https://www.linkedin.com/in/arthur-perdig%C3%A3o-596b98185/" target="_blank" rel="noopener noreferrer" class="contact-card">
+                            <i class="fa-brands fa-linkedin-in contact-ic" aria-hidden="true"></i>
+                            <strong>LinkedIn</strong>
+                            <span data-i18n="contact_linkedin_cta">Acessar Perfil →</span>
                         </a>
+
+                        <a href="https://github.com/arthurperdigao" target="_blank" rel="noopener noreferrer" class="contact-card">
+                            <i class="fa-brands fa-github contact-ic" aria-hidden="true"></i>
+                            <strong>GitHub</strong>
+                            <span data-i18n="contact_github_cta">Ver Repositórios →</span>
+                        </a>
+
+                        <div class="contact-card">
+                            <i class="fa-solid fa-envelope contact-ic" aria-hidden="true"></i>
+                            <strong>arthuradm2016@gmail.com</strong>
+                            <div class="contact-dual-actions">
+                                <button type="button" class="inline-action copy-email-btn" data-email="arthuradm2016@gmail.com" data-i18n="contact_copy_cta">Copiar</button>
+                                <span aria-hidden="true">•</span>
+                                <a href="mailto:arthuradm2016@gmail.com" class="inline-action" data-i18n="contact_send_cta">Enviar</a>
+                            </div>
+                        </div>
+
+                        <a id="whatsapp-link" href="https://wa.me/5531986331106?text=Ol%C3%A1%20Arthur%2C%20vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar!" target="_blank" rel="noopener noreferrer" class="contact-card">
+                            <i class="fa-brands fa-whatsapp contact-ic" aria-hidden="true"></i>
+                            <strong>+55 (31) 98633-1106</strong>
+                            <span data-i18n="contact_whatsapp_cta">Abrir WhatsApp →</span>
+                        </a>
+                    </div>
+
+                    <!-- Resume Download Banner -->
+                    <div class="cv-banner">
+                        <div>
+                            <h3 data-i18n="cv_banner_title">Currículo em PDF (PT &amp; EN)</h3>
+                            <p data-i18n="cv_banner_desc">Versões de 1 página, revisadas e otimizadas para ATS.</p>
+                        </div>
+                        <div class="cv-banner-actions">
+                            <a href="assets/cv/Arthur_Perdigao_CV_PT.pdf" download="Arthur_Perdigao_CV_PT.pdf" class="primary-btn" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+                                <span data-i18n="cv_btn_pt">CV Português</span>
+                            </a>
+                            <a href="assets/cv/Arthur_Perdigao_CV_EN.pdf" download="Arthur_Perdigao_CV_EN.pdf" class="secondary-btn" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+                                <span data-i18n="cv_btn_en">Resume English</span>
+                            </a>
+                        </div>
                     </div>
                 </div>
             </section>
         </main>
 
         <!-- FOOTER -->
-        <footer>
+        <footer class="site-footer">
             <div class="container footer-inner">
-                <div class="footer-left">
-                    <div class="logo">AP<span>.</span> <img src="iconeBrasil.jpg" alt="Brasil" class="flag-img"></div>
-                    <p data-i18n="footer_rights">© 2026 Arthur Perdigão • SDET & QA Architect. Todos os direitos reservados.</p>
-                </div>
+                <p data-i18n="footer_rights">© 2026 Arthur Perdigão • Senior SDET &amp; QA Architect.</p>
                 <div class="footer-socials">
-                    <a href="https://www.linkedin.com/in/arthur-perdig%C3%A3o-596b98185/" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-                    <a href="https://github.com/arthurperdigao" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
-                    <a href="mailto:arthuradm2016@gmail.com" title="E-mail"><i class="fa-solid fa-envelope"></i></a>
-                    <a href="https://wa.me/5531986331106" target="_blank" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="https://www.linkedin.com/in/arthur-perdig%C3%A3o-596b98185/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+                    <a href="https://github.com/arthurperdigao" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                    <a href="mailto:arthuradm2016@gmail.com" aria-label="E-mail"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+                    <a href="https://wa.me/5531986331106" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
                 </div>
             </div>
         </footer>
+    </div>
 
-        <!-- MODAL DE DETALHES DO CASO (SEM BOTÕES INDEVIDOS PARA PROJETOS CORPORATIVOS) -->
-        <div id="project-modal" class="modal">
-            <div class="modal-card">
-                <button class="close-modal-btn" aria-label="Fechar Modal">&times;</button>
-                <div class="modal-content-grid">
+    <!-- ARCHITECTURE CASE STUDY MODAL -->
+    <div id="project-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+        <div class="modal-backdrop" data-close-modal="true"></div>
+        <div class="modal-card" role="document">
+            <button type="button" class="close-modal-btn" id="close-modal-btn" aria-label="Fechar modal">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+
+            <div class="modal-layout">
+                <div class="modal-media-col">
                     <div class="modal-gallery-box">
-                        <img id="modal-img" src="" alt="Case Study Image">
+                        <img id="modal-img" alt="" width="960" height="540">
                         <div id="modal-caption" class="modal-img-caption"></div>
                     </div>
-                    <div class="modal-info-box">
-                        <h2 id="modal-title"></h2>
-                        <p id="modal-desc"></p>
-                        
-                        <!-- AVISO DE CONFIDENCIALIDADE CORPORATIVA (EXIBIDO APENAS EM CASOS DA EMPRESA) -->
-                        <div id="modal-corp-notice" class="modal-corp-notice" style="display: none;">
-                            <i class="fa-solid fa-shield-halved"></i>
-                            <div>
-                                <strong data-i18n="modal_corp_title">Projeto Corporativo Interno</strong>
-                                <p id="modal-corp-p"></p>
-                            </div>
-                        </div>
 
-                        <!-- LINK DO PROJETO (EXIBIDO APENAS PARA OPEN SOURCE / APIFLOWTESTER) -->
-                        <a id="modal-link" href="#" target="_blank" class="primary-btn" style="display: none; margin-top: 1.5rem;">
-                            <i class="fa-brands fa-github"></i> <span>Ver no GitHub</span>
-                        </a>
+                    <div id="modal-tags" class="modal-tags"></div>
+
+                    <div id="modal-corp-notice" class="modal-corp-notice" hidden>
+                        <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+                        <div>
+                            <strong data-i18n="modal_corp_title">Projeto Corporativo sob NDA</strong>
+                            <p id="modal-corp-p"></p>
+                        </div>
+                    </div>
+
+                    <a id="modal-link" href="#" target="_blank" rel="noopener noreferrer" class="primary-btn modal-github-btn" hidden>
+                        <i class="fa-brands fa-github" aria-hidden="true"></i>
+                        <span id="modal-link-label">Ver Código no GitHub</span>
+                    </a>
+                </div>
+
+                <div class="modal-details-col">
+                    <span id="modal-badge" class="modal-badge"></span>
+                    <h2 id="modal-title"></h2>
+
+                    <div class="modal-section">
+                        <h3 data-i18n="modal_sec_challenge">01 // Contexto &amp; Desafio</h3>
+                        <p id="modal-challenge"></p>
+                    </div>
+
+                    <div class="modal-section">
+                        <h3 data-i18n="modal_sec_arch">02 // Arquitetura &amp; Decisões Técnicas</h3>
+                        <p id="modal-architecture"></p>
+                    </div>
+
+                    <div class="modal-section">
+                        <h3 data-i18n="modal_sec_impact">03 // Impacto &amp; Resultados</h3>
+                        <ul id="modal-impact-list" class="modal-impact-list"></ul>
                     </div>
                 </div>
             </div>
         </div>
-
-        <!-- COPIED TOAST -->
-        <div id="copy-toast" class="copy-toast">E-mail copiado!</div>
-
-        <!-- TECHNICAL HUD -->
-        <div id="tech-hud">
-            <div>RES: <span id="hud-res">0x0</span></div>
-            <div>SCR: <span id="hud-scr">0%</span></div>
-            <div>FPS: <span id="hud-fps">60</span></div>
-            <div>LNG: <span id="hud-lng">PT</span></div>
-        </div>
     </div>
 
-    <script src="script.js"></script>
+    <!-- TOAST -->
+    <div id="copy-toast" class="copy-toast" role="status" aria-live="polite"></div>
+
+    <script src="js/translations.js"></script>
+    <script src="js/main.js"></script>
 </body>
 </html>

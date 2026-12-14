@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="bgBank" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070a14"/>
+      <stop offset="50%" stop-color="#0d1322"/>
+      <stop offset="100%" stop-color="#060810"/>
+    </linearGradient>
+    <radialGradient id="amberHalo" cx="25%" cy="25%" r="55%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyanBank" cx="80%" cy="75%" r="55%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridBank" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#f59e0b" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrCyanB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00e5ff"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="540" fill="url(#bgBank)"/>
+  <rect width="960" height="540" fill="url(#gridBank)"/>
+  <rect width="960" height="540" fill="url(#amberHalo)"/>
+  <rect width="960" height="540" fill="url(#cyanBank)"/>
+
+  <!-- Header -->
+  <rect x="28" y="24" width="904" height="48" rx="12" fill="#0c1220" fill-opacity="0.9" stroke="#f59e0b" stroke-opacity="0.35"/>
+  <circle cx="52" cy="48" r="5" fill="#f59e0b"/>
+  <text x="68" y="53" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" font-weight="700" fill="#e2e8f0" letter-spacing="1.2">ARCHITECTURE BLUEPRINT // FINTECH PAYROLL LOANS QA MATRIX</text>
+  <rect x="748" y="34" width="168" height="28" rx="14" fill="#f59e0b" fill-opacity="0.14" stroke="#f59e0b" stroke-opacity="0.45"/>
+  <text x="832" y="52" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#fbbf24">BANCO INTER • FINTECH</text>
+
+  <!-- Column 1: Credit Modalities -->
+  <rect x="28" y="96" width="234" height="328" rx="16" fill="#0c1220" fill-opacity="0.8" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="48" y="124" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#fbbf24" letter-spacing="1.1">01 / REGULATED PRODUCTS</text>
+
+  <g transform="translate(46, 146)">
+    <rect width="198" height="76" rx="12" fill="#161b2c" stroke="#f59e0b" stroke-opacity="0.4"/>
+    <text x="16" y="28" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#ffffff">SIAPE</text>
+    <text x="16" y="48" font-family="ui-monospace, monospace" font-size="10.5" fill="#fde68a">Federal Payroll Credit</text>
+    <text x="16" y="64" font-family="ui-monospace, monospace" font-size="10" fill="#94a3b8">Margin &amp; Contract Rules</text>
+  </g>
+
+  <g transform="translate(46, 236)">
+    <rect width="198" height="76" rx="12" fill="#161b2c" stroke="#f59e0b" stroke-opacity="0.4"/>
+    <text x="16" y="28" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#ffffff">Private CLT</text>
+    <text x="16" y="48" font-family="ui-monospace, monospace" font-size="10.5" fill="#fde68a">Corporate Payroll Loans</text>
+    <text x="16" y="64" font-family="ui-monospace, monospace" font-size="10" fill="#94a3b8">Eligibility &amp; Simulation</text>
+  </g>
+
+  <g transform="translate(46, 326)">
+    <rect width="198" height="76" rx="12" fill="#161b2c" stroke="#f59e0b" stroke-opacity="0.4"/>
+    <text x="16" y="28" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#ffffff">INSS Auction</text>
+    <text x="16" y="48" font-family="ui-monospace, monospace" font-size="10.5" fill="#fde68a">Leilão INSS Workflows</text>
+    <text x="16" y="64" font-family="ui-monospace, monospace" font-size="10" fill="#94a3b8">Approval &amp; Disbursement</text>
+  </g>
+
+  <!-- Arrows 1 -> 2 -->
+  <path d="M 262 184 L 308 184" stroke="#f59e0b" stroke-width="1.8" marker-end="url(#arrAmber)"/>
+  <path d="M 262 274 L 308 274" stroke="#f59e0b" stroke-width="1.8" marker-end="url(#arrAmber)"/>
+  <path d="M 262 364 L 308 364" stroke="#f59e0b" stroke-width="1.8" marker-end="url(#arrAmber)"/>
+
+  <!-- Column 2: Multiplatform QA & Data Governance -->
+  <rect x="314" y="96" width="328" height="328" rx="16" fill="#0f172a" fill-opacity="0.94" stroke="#00e5ff" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="334" y="124" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#00e5ff" letter-spacing="1.1">02 / MULTIPLATFORM VALIDATION</text>
+
+  <!-- Platform Matrix pills -->
+  <g transform="translate(334, 144)">
+    <rect width="288" height="86" rx="12" fill="#14213d" stroke="#00e5ff" stroke-opacity="0.45"/>
+    <text x="16" y="25" font-family="system-ui, sans-serif" font-size="13.5" font-weight="800" fill="#ffffff">Channels Under Test</text>
+    <rect x="16" y="40" width="80" height="30" rx="8" fill="#00e5ff" fill-opacity="0.14" stroke="#00e5ff" stroke-opacity="0.4"/>
+    <text x="56" y="59" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#00e5ff">Web App</text>
+    <rect x="104" y="40" width="84" height="30" rx="8" fill="#7c5cff" fill-opacity="0.18" stroke="#7c5cff" stroke-opacity="0.45"/>
+    <text x="146" y="59" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#c4b5fd">WebView</text>
+    <rect x="196" y="40" width="76" height="30" rx="8" fill="#10b981" fill-opacity="0.15" stroke="#10b981" stroke-opacity="0.45"/>
+    <text x="234" y="59" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#34d399">iOS/And</text>
+  </g>
+
+  <g transform="translate(334, 244)">
+    <rect width="288" height="76" rx="12" fill="#14213d" stroke="#f59e0b" stroke-opacity="0.45"/>
+    <text x="16" y="26" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#ffffff">Playwright TypeScript Routines</text>
+    <text x="16" y="46" font-family="ui-monospace, monospace" font-size="10.5" fill="#cbd5e1">Fast Local Execution Runners</text>
+    <text x="16" y="62" font-family="ui-monospace, monospace" font-size="10" fill="#fbbf24">Accelerated Daily Validations</text>
+  </g>
+
+  <g transform="translate(334, 334)">
+    <rect width="288" height="72" rx="12" fill="#111c33" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text x="16" y="26" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">Traceable Test Data Provisioning</text>
+    <text x="16" y="46" font-family="ui-monospace, monospace" font-size="10.5" fill="#94a3b8">Realistic Staging &amp; UAT Data States</text>
+    <text x="16" y="61" font-family="ui-monospace, monospace" font-size="10" fill="#00e5ff">Zero-leakage Synthetic Modeling</text>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <path d="M 642 260 L 688 260" stroke="#00e5ff" stroke-width="2.2" marker-end="url(#arrCyanB)"/>
+
+  <!-- Column 3: Product Ownership & Governance -->
+  <rect x="696" y="96" width="236" height="328" rx="16" fill="#0c1220" fill-opacity="0.82" stroke="#10b981" stroke-opacity="0.35"/>
+  <text x="716" y="124" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#34d399" letter-spacing="1.1">03 / OWNERSHIP &amp; DELIVERY</text>
+
+  <g transform="translate(714, 146)">
+    <rect width="200" height="86" rx="12" fill="#132234" stroke="#00e5ff" stroke-opacity="0.4"/>
+    <text x="14" y="26" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#ffffff">E2E Quality Owner</text>
+    <text x="14" y="46" font-family="ui-monospace, monospace" font-size="10.5" fill="#cbd5e1">From Refinement to</text>
+    <text x="14" y="62" font-family="ui-monospace, monospace" font-size="10.5" fill="#cbd5e1">Production Sign-Off</text>
+    <text x="14" y="77" font-family="ui-monospace, monospace" font-size="10" fill="#00e5ff">High-Compliance Banking</text>
+  </g>
+
+  <g transform="translate(714, 248)">
+    <rect width="200" height="154" rx="12" fill="#0e2324" stroke="#10b981" stroke-opacity="0.5"/>
+    <text x="14" y="28" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#34d399">LEADERSHIP HIGHLIGHT</text>
+    <text x="14" y="54" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#ffffff">PO Substitute</text>
+    <text x="14" y="76" font-family="system-ui, sans-serif" font-size="12" fill="#cbd5e1">Stepped in for the</text>
+    <text x="14" y="94" font-family="system-ui, sans-serif" font-size="12" fill="#cbd5e1">Product Owner during</text>
+    <text x="14" y="112" font-family="system-ui, sans-serif" font-size="12" fill="#cbd5e1">absences, guiding</text>
+    <text x="14" y="130" font-family="system-ui, sans-serif" font-size="12" fill="#a7f3d0">scope &amp; release gates.</text>
+  </g>
+
+  <!-- Bottom Strip -->
+  <rect x="28" y="446" width="904" height="68" rx="14" fill="#0c1220" fill-opacity="0.9" stroke="#ffffff" stroke-opacity="0.09"/>
+  <g transform="translate(52, 466)">
+    <text x="0" y="10" font-family="ui-monospace, monospace" font-size="10" fill="#64748b">DOMAINS</text>
+    <text x="0" y="30" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#fbbf24">SIAPE • CLT • INSS</text>
+  </g>
+  <line x1="256" y1="458" x2="256" y2="502" stroke="#ffffff" stroke-opacity="0.1"/>
+  <g transform="translate(280, 466)">
+    <text x="0" y="10" font-family="ui-monospace, monospace" font-size="10" fill="#64748b">PLATFORMS</text>
+    <text x="0" y="30" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Web • WebView • iOS • Android</text>
+  </g>
+  <line x1="546" y1="458" x2="546" y2="502" stroke="#ffffff" stroke-opacity="0.1"/>
+  <g transform="translate(570, 466)">
+    <text x="0" y="10" font-family="ui-monospace, monospace" font-size="10" fill="#64748b">ENVIRONMENTS</text>
+    <text x="0" y="30" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#00e5ff">Staging &amp; UAT</text>
+  </g>
+  <line x1="744" y1="458" x2="744" y2="502" stroke="#ffffff" stroke-opacity="0.1"/>
+  <g transform="translate(766, 466)">
+    <text x="0" y="10" font-family="ui-monospace, monospace" font-size="10" fill="#64748b">COMPLIANCE</text>
+    <text x="0" y="30" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#34d399">Banking NDA</text>
+  </g>
+</svg>
+

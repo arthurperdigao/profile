@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="bgRag" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060916"/>
+      <stop offset="50%" stop-color="#0d1128"/>
+      <stop offset="100%" stop-color="#050812"/>
+    </linearGradient>
+    <radialGradient id="purpleHalo" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#7c5cff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#7c5cff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyanHalo" cx="85%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridRag" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#7c5cff" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <marker id="arrC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00e5ff"/>
+    </marker>
+    <marker id="arrP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a78bfa"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="960" height="540" fill="url(#bgRag)"/>
+  <rect width="960" height="540" fill="url(#gridRag)"/>
+  <rect width="960" height="540" fill="url(#purpleHalo)"/>
+  <rect width="960" height="540" fill="url(#cyanHalo)"/>
+
+  <!-- Header -->
+  <rect x="28" y="24" width="904" height="48" rx="12" fill="#0d1329" fill-opacity="0.9" stroke="#7c5cff" stroke-opacity="0.38"/>
+  <circle cx="52" cy="48" r="5" fill="#00e5ff"/>
+  <text x="68" y="53" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" font-weight="700" fill="#e2e8f0" letter-spacing="1.2">ARCHITECTURE BLUEPRINT // GENERATIVE AI RAG + JIRA/CONFLUENCE SCRAPER</text>
+  <rect x="720" y="34" width="196" height="28" rx="14" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-opacity="0.5"/>
+  <text x="818" y="52" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#34d399">-89% DEV ESCALATIONS</text>
+
+  <!-- Step 1: Data Sources -->
+  <rect x="28" y="96" width="214" height="296" rx="16" fill="#0d1329" fill-opacity="0.8" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="46" y="124" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#a78bfa" letter-spacing="1.1">01 / KNOWLEDGE SOURCES</text>
+
+  <g transform="translate(44, 142)">
+    <rect width="182" height="68" rx="10" fill="#141d3a" stroke="#00e5ff" stroke-opacity="0.4"/>
+    <text x="14" y="26" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Jira Issues</text>
+    <text x="14" y="44" font-family="ui-monospace, monospace" font-size="10.5" fill="#00e5ff">Resolved Bugs Stream</text>
+    <text x="14" y="59" font-family="ui-monospace, monospace" font-size="10" fill="#94a3b8">Root Cause + Resolution</text>
+  </g>
+
+  <g transform="translate(44, 224)">
+    <rect width="182" height="68" rx="10" fill="#141d3a" stroke="#7c5cff" stroke-opacity="0.45"/>
+    <text x="14" y="26" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Confluence</text>
+    <text x="14" y="44" font-family="ui-monospace, monospace" font-size="10.5" fill="#c4b5fd">Technical Runbooks</text>
+    <text x="14" y="59" font-family="ui-monospace, monospace" font-size="10" fill="#94a3b8">Procedures &amp; Docs</text>
+  </g>
+
+  <g transform="translate(44, 306)">
+    <rect width="182" height="68" rx="10" fill="#141d3a" stroke="#ffffff" stroke-opacity="0.15"/>
+    <text x="14" y="26" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Curated Guides</text>
+    <text x="14" y="44" font-family="ui-monospace, monospace" font-size="10.5" fill="#cbd5e1">Manual Domain Rules</text>
+    <text x="14" y="59" font-family="ui-monospace, monospace" font-size="10" fill="#94a3b8">Support Playbooks</text>
+  </g>
+
+  <!-- Connectors 1 -> 2 -->
+  <path d="M 242 176 L 284 176" stroke="#00e5ff" stroke-width="1.8" marker-end="url(#arrC)"/>
+  <path d="M 242 258 L 284 258" stroke="#a78bfa" stroke-width="1.8" marker-end="url(#arrP)"/>
+  <path d="M 242 340 L 284 340" stroke="#00e5ff" stroke-width="1.8" stroke-dasharray="4 4" marker-end="url(#arrC)"/>
+
+  <!-- Step 2: Proprietary Scraper + RAG Pipeline -->
+  <rect x="290" y="96" width="320" height="296" rx="16" fill="#101833" fill-opacity="0.94" stroke="#7c5cff" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="310" y="124" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#00e5ff" letter-spacing="1.1">02 / PROPRIETARY SCRAPING &amp; RAG</text>
+
+  <g transform="translate(310, 142)">
+    <rect width="280" height="66" rx="12" fill="#162244" stroke="#00e5ff" stroke-opacity="0.5"/>
+    <text x="16" y="26" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#ffffff">Proprietary Scraping API</text>
+    <text x="16" y="45" font-family="ui-monospace, monospace" font-size="10.5" fill="#cbd5e1">Continuous Ticket Tracking &amp; Extraction</text>
+    <text x="16" y="59" font-family="ui-monospace, monospace" font-size="10" fill="#00e5ff">Auto-syncs resolved solutions</text>
+  </g>
+
+  <path d="M 450 208 L 450 226" stroke="#00e5ff" stroke-width="1.8" marker-end="url(#arrC)"/>
+
+  <g transform="translate(310, 232)">
+    <rect width="280" height="64" rx="12" fill="#181f44" stroke="#7c5cff" stroke-opacity="0.55"/>
+    <text x="16" y="25" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#ffffff">Semantic Indexing &amp; RAG Store</text>
+    <text x="16" y="44" font-family="ui-monospace, monospace" font-size="10.5" fill="#c4b5fd">Chunking • Embeddings • Context Retrieval</text>
+  </g>
+
+  <path d="M 450 296 L 450 314" stroke="#a78bfa" stroke-width="1.8" marker-end="url(#arrP)"/>
+
+  <g transform="translate(310, 320)">
+    <rect width="280" height="56" rx="12" fill="#13243f" stroke="#10b981" stroke-opacity="0.45"/>
+    <text x="16" y="24" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">Self-Updating Feedback Loop</text>
+    <text x="16" y="43" font-family="ui-monospace, monospace" font-size="10.5" fill="#34d399">Every closed bug enriches AI accuracy</text>
+  </g>
+
+  <!-- Connector 2 -> 3 -->
+  <path d="M 610 244 L 656 244" stroke="#10b981" stroke-width="2.2" marker-end="url(#arrG)"/>
+
+  <!-- Step 3: Support LLM Agent & Impact -->
+  <rect x="664" y="96" width="268" height="296" rx="16" fill="#0d1329" fill-opacity="0.86" stroke="#00e5ff" stroke-opacity="0.38"/>
+  <text x="684" y="124" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#34d399" letter-spacing="1.1">03 / SUPPORT AGENT &amp; IMPACT</text>
+
+  <g transform="translate(682, 142)">
+    <rect width="232" height="92" rx="12" fill="#14213d" stroke="#00e5ff" stroke-opacity="0.4"/>
+    <text x="14" y="26" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#ffffff">N1 &amp; N2 LLM Chat</text>
+    <text x="14" y="46" font-family="ui-monospace, monospace" font-size="10.5" fill="#cbd5e1">• Grounded technical answers</text>
+    <text x="14" y="63" font-family="ui-monospace, monospace" font-size="10.5" fill="#cbd5e1">• Cites historical bug fixes</text>
+    <text x="14" y="80" font-family="ui-monospace, monospace" font-size="10.5" fill="#00e5ff">• Instant first-line resolution</text>
+  </g>
+
+  <!-- Real Impact Metric Card -->
+  <g transform="translate(682, 248)">
+    <rect width="232" height="126" rx="12" fill="#0b2421" stroke="#10b981" stroke-opacity="0.65" stroke-width="1.5"/>
+    <text x="16" y="24" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#34d399" letter-spacing="0.8">MEASURED PRODUCTION IMPACT</text>
+    <text x="16" y="62" font-family="system-ui, sans-serif" font-size="34" font-weight="800" fill="#ffffff">18 → 2</text>
+    <text x="140" y="58" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#34d399">(-89%)</text>
+    <text x="16" y="84" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#d1fae5">Monthly dev escalations</text>
+    <text x="16" y="102" font-family="ui-monospace, monospace" font-size="10" fill="#6ee7b7">Across all engineering squads</text>
+    <!-- Mini bar comparison -->
+    <rect x="16" y="111" width="160" height="5" rx="2.5" fill="#ffffff" fill-opacity="0.16"/>
+    <rect x="16" y="111" width="18" height="5" rx="2.5" fill="#10b981"/>
+  </g>
+
+  <!-- Bottom Metrics Strip -->
+  <rect x="28" y="414" width="904" height="100" rx="14" fill="#0d1329" fill-opacity="0.9" stroke="#ffffff" stroke-opacity="0.09"/>
+  <g transform="translate(52, 438)">
+    <text x="0" y="10" font-family="ui-monospace, monospace" font-size="10" fill="#64748b">DEV TICKETS / MONTH</text>
+    <text x="0" y="36" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#34d399">18 → ~2 avg</text>
+    <text x="0" y="54" font-family="ui-monospace, monospace" font-size="10.5" fill="#94a3b8">~89% escalation drop</text>
+  </g>
+  <line x1="274" y1="430" x2="274" y2="498" stroke="#ffffff" stroke-opacity="0.1"/>
+  <g transform="translate(298, 438)">
+    <text x="0" y="10" font-family="ui-monospace, monospace" font-size="10" fill="#64748b">INGESTION PIPELINE</text>
+    <text x="0" y="36" font-family="system-ui, sans-serif" font-size="19" font-weight="700" fill="#f8fafc">Automated Scraping</text>
+    <text x="0" y="54" font-family="ui-monospace, monospace" font-size="10.5" fill="#00e5ff">Jira + Confluence Sync</text>
+  </g>
+  <line x1="540" y1="430" x2="540" y2="498" stroke="#ffffff" stroke-opacity="0.1"/>
+  <g transform="translate(564, 438)">
+    <text x="0" y="10" font-family="ui-monospace, monospace" font-size="10" fill="#64748b">TARGET TEAMS</text>
+    <text x="0" y="36" font-family="system-ui, sans-serif" font-size="19" font-weight="700" fill="#f8fafc">Support N1 &amp; N2</text>
+    <text x="0" y="54" font-family="ui-monospace, monospace" font-size="10.5" fill="#c4b5fd">High-precision AI Chat</text>
+  </g>
+  <line x1="766" y1="430" x2="766" y2="498" stroke="#ffffff" stroke-opacity="0.1"/>
+  <g transform="translate(788, 438)">
+    <text x="0" y="10" font-family="ui-monospace, monospace" font-size="10" fill="#64748b">PRIVACY</text>
+    <text x="0" y="36" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#f8fafc">Internal IP</text>
+    <text x="0" y="54" font-family="ui-monospace, monospace" font-size="10.5" fill="#94a3b8">Paytrack NDA</text>
+  </g>
+</svg>
+

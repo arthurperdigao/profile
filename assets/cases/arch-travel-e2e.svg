@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060b16"/>
+      <stop offset="50%" stop-color="#0a1224"/>
+      <stop offset="100%" stop-color="#050811"/>
+    </linearGradient>
+    <radialGradient id="cyanGlow" cx="25%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violetGlow" cx="80%" cy="75%" r="50%">
+      <stop offset="0%" stop-color="#7c5cff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#7c5cff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lineCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#7c5cff" stop-opacity="0.9"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00e5ff" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00e5ff"/>
+    </marker>
+    <marker id="arrowEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="960" height="540" fill="url(#bgGrad)"/>
+  <rect width="960" height="540" fill="url(#grid)"/>
+  <rect width="960" height="540" fill="url(#cyanGlow)"/>
+  <rect width="960" height="540" fill="url(#violetGlow)"/>
+
+  <!-- Top Header Bar -->
+  <rect x="28" y="24" width="904" height="48" rx="12" fill="#0b1326" fill-opacity="0.88" stroke="#00e5ff" stroke-opacity="0.28"/>
+  <circle cx="52" cy="48" r="5" fill="#10b981"/>
+  <text x="68" y="53" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" font-weight="700" fill="#e2e8f0" letter-spacing="1.2">ARCHITECTURE BLUEPRINT // PLAYWRIGHT &amp; VITEST E2E SUITE</text>
+  <rect x="752" y="34" width="164" height="28" rx="14" fill="#00e5ff" fill-opacity="0.12" stroke="#00e5ff" stroke-opacity="0.45"/>
+  <text x="834" y="52" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700" fill="#00e5ff">100+ E2E SCENARIOS</text>
+
+  <!-- Column 1: Travel Verticals -->
+  <rect x="28" y="96" width="236" height="330" rx="16" fill="#0b1326" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="48" y="124" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700" fill="#00e5ff" letter-spacing="1.2">01 / TRAVEL VERTICALS</text>
+
+  <!-- 4 vertical boxes -->
+  <g transform="translate(46, 142)">
+    <rect width="200" height="56" rx="10" fill="#101b33" stroke="#00e5ff" stroke-opacity="0.35"/>
+    <circle cx="22" cy="28" r="4" fill="#00e5ff"/>
+    <text x="38" y="25" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Air / Flights</text>
+    <text x="38" y="43" font-family="ui-monospace, monospace" font-size="10.5" fill="#94a3b8">Search • Booking • Issue</text>
+  </g>
+  <g transform="translate(46, 210)">
+    <rect width="200" height="56" rx="10" fill="#101b33" stroke="#00e5ff" stroke-opacity="0.35"/>
+    <circle cx="22" cy="28" r="4" fill="#00e5ff"/>
+    <text x="38" y="25" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Hotels</text>
+    <text x="38" y="43" font-family="ui-monospace, monospace" font-size="10.5" fill="#94a3b8">Availability • Reservation</text>
+  </g>
+  <g transform="translate(46, 278)">
+    <rect width="200" height="56" rx="10" fill="#101b33" stroke="#00e5ff" stroke-opacity="0.35"/>
+    <circle cx="22" cy="28" r="4" fill="#7c5cff"/>
+    <text x="38" y="25" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Bus / Road</text>
+    <text x="38" y="43" font-family="ui-monospace, monospace" font-size="10.5" fill="#94a3b8">Seat Map • Ticket • Cancel</text>
+  </g>
+  <g transform="translate(46, 346)">
+    <rect width="200" height="56" rx="10" fill="#101b33" stroke="#00e5ff" stroke-opacity="0.35"/>
+    <circle cx="22" cy="28" r="4" fill="#7c5cff"/>
+    <text x="38" y="25" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Car Rentals</text>
+    <text x="38" y="43" font-family="ui-monospace, monospace" font-size="10.5" fill="#94a3b8">Rates • Policies • Checkout</text>
+  </g>
+
+  <!-- Connectors Col 1 -> Col 2 -->
+  <path d="M 264 170 L 312 170" stroke="#00e5ff" stroke-width="1.8" stroke-dasharray="4 4" marker-end="url(#arrowCyan)"/>
+  <path d="M 264 238 L 312 238" stroke="#00e5ff" stroke-width="1.8" marker-end="url(#arrowCyan)"/>
+  <path d="M 264 306 L 312 306" stroke="#00e5ff" stroke-width="1.8" marker-end="url(#arrowCyan)"/>
+  <path d="M 264 374 L 312 374" stroke="#00e5ff" stroke-width="1.8" stroke-dasharray="4 4" marker-end="url(#arrowCyan)"/>
+
+  <!-- Column 2: Core QA Engine -->
+  <rect x="318" y="96" width="320" height="330" rx="16" fill="#0d172e" fill-opacity="0.92" stroke="#00e5ff" stroke-opacity="0.5" stroke-width="1.5"/>
+  <text x="340" y="124" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700" fill="#00e5ff" letter-spacing="1.2">02 / MULTI-LAYER QA ARCHITECTURE</text>
+
+  <!-- Core Blocks -->
+  <g transform="translate(338, 142)">
+    <rect width="280" height="74" rx="12" fill="#13213e" stroke="#00e5ff" stroke-opacity="0.5"/>
+    <text x="16" y="26" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#ffffff">Playwright + TypeScript E2E</text>
+    <text x="16" y="46" font-family="ui-monospace, monospace" font-size="11" fill="#cbd5e1">Page Objects • Isolated Fixtures</text>
+    <text x="16" y="62" font-family="ui-monospace, monospace" font-size="10.5" fill="#00e5ff">Transactional Critical Flows</text>
+  </g>
+
+  <g transform="translate(338, 228)">
+    <rect width="280" height="74" rx="12" fill="#13213e" stroke="#7c5cff" stroke-opacity="0.55"/>
+    <text x="16" y="26" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#ffffff">Vitest + API Contract Layer</text>
+    <text x="16" y="46" font-family="ui-monospace, monospace" font-size="11" fill="#cbd5e1">REST Validation • Schema Checks</text>
+    <text x="16" y="62" font-family="ui-monospace, monospace" font-size="10.5" fill="#a78bfa">Partner Mocks &amp; Risk Analysis</text>
+  </g>
+
+  <g transform="translate(338, 314)">
+    <rect width="280" height="88" rx="12" fill="#101b33" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text x="16" y="25" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#f8fafc">BDD &amp; Environment Matrix</text>
+    <rect x="16" y="38" width="76" height="24" rx="6" fill="#00e5ff" fill-opacity="0.12" stroke="#00e5ff" stroke-opacity="0.3"/>
+    <text x="54" y="54" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#00e5ff">LOCAL</text>
+    <rect x="102" y="38" width="84" height="24" rx="6" fill="#7c5cff" fill-opacity="0.15" stroke="#7c5cff" stroke-opacity="0.35"/>
+    <text x="144" y="54" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#c4b5fd">STAGING</text>
+    <rect x="196" y="38" width="68" height="24" rx="6" fill="#10b981" fill-opacity="0.14" stroke="#10b981" stroke-opacity="0.35"/>
+    <text x="230" y="54" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#34d399">UAT</text>
+    <text x="16" y="78" font-family="ui-monospace, monospace" font-size="10" fill="#94a3b8">Gherkin Scenarios • Manual + Automated</text>
+  </g>
+
+  <!-- Connector Col 2 -> Col 3 -->
+  <path d="M 638 260 L 688 260" stroke="#10b981" stroke-width="2.2" marker-end="url(#arrowEmerald)"/>
+
+  <!-- Column 3: Quality Gates & Homologation -->
+  <rect x="696" y="96" width="236" height="330" rx="16" fill="#0b1326" fill-opacity="0.78" stroke="#10b981" stroke-opacity="0.35"/>
+  <text x="716" y="124" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700" fill="#34d399" letter-spacing="1.2">03 / QUALITY GATES</text>
+
+  <g transform="translate(714, 146)">
+    <rect width="200" height="78" rx="12" fill="#0f2422" stroke="#10b981" stroke-opacity="0.45"/>
+    <text x="14" y="26" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">Integrator Approval</text>
+    <text x="14" y="46" font-family="ui-monospace, monospace" font-size="10.5" fill="#a7f3d0">Technical Certification</text>
+    <text x="14" y="63" font-family="ui-monospace, monospace" font-size="10.5" fill="#34d399">Strict Go / No-Go Criteria</text>
+  </g>
+
+  <g transform="translate(714, 240)">
+    <rect width="200" height="74" rx="12" fill="#101b33" stroke="#00e5ff" stroke-opacity="0.3"/>
+    <text x="14" y="26" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">Regression Shield</text>
+    <text x="14" y="45" font-family="ui-monospace, monospace" font-size="10.5" fill="#94a3b8">End-to-End Business</text>
+    <text x="14" y="61" font-family="ui-monospace, monospace" font-size="10.5" fill="#94a3b8">Flow Resilience</text>
+  </g>
+
+  <g transform="translate(714, 330)">
+    <rect width="200" height="72" rx="12" fill="#101b33" stroke="#10b981" stroke-opacity="0.4"/>
+    <circle cx="22" cy="26" r="5" fill="#10b981"/>
+    <text x="36" y="30" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#34d399">PROD READY</text>
+    <text x="14" y="54" font-family="ui-monospace, monospace" font-size="10.5" fill="#cbd5e1">Controlled Partner Rollout</text>
+  </g>
+
+  <!-- Bottom Telemetry Strip -->
+  <rect x="28" y="446" width="904" height="68" rx="14" fill="#0b1326" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.09"/>
+  <g transform="translate(52, 466)">
+    <text x="0" y="10" font-family="ui-monospace, monospace" font-size="10" fill="#64748b">COVERAGE SCOPE</text>
+    <text x="0" y="30" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">4 Core Travel Verticals</text>
+  </g>
+  <line x1="258" y1="458" x2="258" y2="502" stroke="#ffffff" stroke-opacity="0.1"/>
+  <g transform="translate(282, 466)">
+    <text x="0" y="10" font-family="ui-monospace, monospace" font-size="10" fill="#64748b">AUTOMATED SUITE</text>
+    <text x="0" y="30" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#00e5ff">100+ E2E Scenarios</text>
+  </g>
+  <line x1="488" y1="458" x2="488" y2="502" stroke="#ffffff" stroke-opacity="0.1"/>
+  <g transform="translate(512, 466)">
+    <text x="0" y="10" font-family="ui-monospace, monospace" font-size="10" fill="#64748b">STACK</text>
+    <text x="0" y="30" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Playwright • Vitest • TS</text>
+  </g>
+  <line x1="736" y1="458" x2="736" y2="502" stroke="#ffffff" stroke-opacity="0.1"/>
+  <g transform="translate(758, 466)">
+    <text x="0" y="10" font-family="ui-monospace, monospace" font-size="10" fill="#64748b">COMPLIANCE</text>
+    <text x="0" y="30" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#34d399">Enterprise NDA</text>
+  </g>
+</svg>
+
